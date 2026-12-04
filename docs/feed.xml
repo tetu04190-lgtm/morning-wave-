@@ -9,57 +9,58 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://tetu04190-lgtm.github.io/morning-wave-/cover.png"/>
-    <lastBuildDate>Fri, 04 Dec 2026 07:05:24 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:31:10 +0900</lastBuildDate>
     <item>
       <title>12月4日 朝のニュース</title>
-      <description>・運転免許証不正流用 無関係の個人情報を組対システムに入力か（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261203de85980
-・【動画】Pickup NEWS（12月4日）（NHKONEニュース|社会）
-  https://news.web.nhk/newsweb/na/nd-20261203de85939
-・エヌビディアCEO 半導体のう回輸出の可能性を認める（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261204de86031
-・安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261203de86007
-・遺伝性の乳がんの女性 着床前診断を申請 学会で審査へ（NHKONEニュース|社会）
-  https://news.web.nhk/newsweb/na/nd-20261203de86000
-・消費税 定数削減 野党は並行審議認めず 会期延長の見方も（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261204de86032
-・OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大（ITmedia AI＋ 最新記事一覧）
-  https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/
-・【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座（ビジネス+IT）
-  https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EMHhKZGpkWWdZYWlFMURfZHBWTkFoSkxLQTN5U2ZkLXQxWC1VaFZGTFFWTFhfRkZvNXpsbTllalpsU0R0YVFXYXJvZGk?oc=5
-・OpenAI、独自AI半導体を大規模導入へ ソフトバンク傘下企業と交渉（株式会社エクサウィザーズ）
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCM2Mxb2xUVmx6RVJjY3lWVDFzMC1md2lQYUl4N1NwWGZXNXZ6Z3VHUFIyX2VQR0ItTXdKVnVmVEhqZUNKR2tLR2RJY1o0bldsdnc0cEFFdVV6ZUFFam5mVXFoQU1NTUN1?oc=5
-・安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ（ITmedia AI＋ 最新記事一覧）
-  https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html
-・【2026年最新】生成AIおすすめ比較10選！ChatGPT、Gemini、Claudeの性能を徹底検証（AIsmiley）
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE82dy1sZ3VMNHNRNkFzdjR0LXhqdE4tZkp0d1c3Q1VaVElDV2FuMmJ4OFhuM2VLSlNnaVlRUHFoaXhyejlqbW5vdEpZTnBmZEN3V3g5eUM1MWh6NXQ1amY1VGFwSQ?oc=5
-・企業のAI導入はどこへ向かうか――コグニザントが見る世界の実践と、日本企業の可能性（Ledge.ai）
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE40czkwNnNzSUkwcjBEeE1fd0V0NS11eEZ3Z0lSWVdWVFJFTWwyRVpCMHJqdTBkSkg5N2tVdzlVcU9KdDNPVVRMa3BxUnoxZjN6d3JLWmlKT1lnaDJwNzlUTQ?oc=5
-・【レビュー】iPhone Duoを開いたまま高速充電！UGREEN製スタンド（iPhone Mania）
-  https://iphone-mania.jp/goods-609539/
-・DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃（PC Watch）
-  https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html
-・「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】（窓の杜）
-  https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2161799.html
-・Apple、次の微細化はTSMCのA14（1.4nm）で初期顧客に〜A16見送りか（iPhone Mania）
-  https://iphone-mania.jp/apple-609526/
-・【西川和久の不定期コラム】メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた（PC Watch）
-  https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html
-・古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず（窓の杜）
-  https://forest.watch.impress.co.jp/docs/news/2161592.html
-・カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す（ITmedia NEWS 最新記事一覧）
-  https://www.itmedia.co.jp/news/article/2612/03/2000003704/
-・WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表（GIGAZINE）
-  https://gigazine.net/news/20261204-post-quantum-wireguard-v2/
-・Amazonがライフや成城石井など提携ネットスーパーを終了、一本化へ（ケータイ Watch）
-  https://k-tai.watch.impress.co.jp/docs/news/2161785.html
-・「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」（ITmedia NEWS 最新記事一覧）
-  https://www.</description>
+      <description>・大阪 藤井寺 長屋から燃え広がる火事 消防“病院搬送者なし”（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261204de86419
+・「線状降水帯直前予測」“的中率”29％ 開始前の想定下回る（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261204de86257
+・“ロシア西部の核関連施設で火災 5人死亡” 国営通信（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261204de86536
+・三重 いなべ 遺体遺棄事件 自宅で妻の財布隠された状態で発見（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261204de86486
+・免許証情報 警察が不適正扱い 組織犯罪対策部門でなぜ（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261204de86079
+・ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261204de86539
+・「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/
+・【神アプリ量産】Claudeに頼むだけでアプリが完成、Install as appがスゴイ（ビジネス+IT）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BNTEtVTB3cGxkQ3VzbXdMbDRfOGd5RWJIdG1RLVozQW91a1VhVGNVMzR5cjlhN3ZvQkUzNzB3OUpiT3Y0RDRZZzhzamdmRl8zSW5r?oc=5
+・米政権、ＡＩ合意署名企業と会合 内部統制の導入期限設定（Reuters）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE12TC1ndWV6ZzJ0YklpX3ZwOTZhNHVHdkdHdlA3SEVYTThmMzI2ejNaUXBFWnVlLWt1NFNfTGdQY1dJRkNfbHJVWVQ3U21RQURLcFVMOXpEa3ZaQWNQcDB4eDdrRWk1c0M0eFBKbnBrTWZ2TlV3eXJEb3pZTmtBZG8?oc=5
+・横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に（ITmedia AI＋ 最新記事一覧）
+  https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html
+・NEC、「Claude Code」を使ったモダナイゼーションサービスを開始（ZDNET Japan）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMTV9yam5mOW5vcndJd1pnUzhxSUV4Tzl6dUQ2MjBMSmFfNWtjSGJZUldPUXpkTF9SaWtQdFBqZkVfZmRHRDU1X1A1TTI5ZEUwdWUw?oc=5
+・ChatGPT Business（旧Team）とは？料金・モデル・法人導入の注意点を解説【2026年版】 - AI新聞（株式会社エクサウィザーズ）
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE94ZTRmZndPWGY1N0VYd2F1anVYZnZRbnlaUjdGT1AtLXZqTk45Z3NObGtvRk9pTnQwRGxvSkI5ZThZd3QxZ05Ia3BTMFRuTktKNG53bWxZbi1LVDJTYXVNOUs0Vy1yOWZEN3VFOUVhZ21yRmhq?oc=5
+・iOS27.2にセルフィーで年齢確認する新機能〜画像は即削除（iPhone Mania）
+  https://iphone-mania.jp/ios-609553/
+・300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2162103.html
+・「HSPプログラムコンテスト2026」の入賞作品が発表／実用性の高いオーディオビジュアライザーソフトやオープンワールドのフライトゲームなど38作品が受賞（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2162112.html
+・iPhone18の3つの進化点〜バッテリー容量拡大とA20、9GBメモリ搭載か（iPhone Mania）
+  https://iphone-mania.jp/iphone18-609557/
+・古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2162097.html
+・375作品から選ばれた11本 ～国際AIクリエイターアワード2026の受賞作を一挙紹介！【生成AIストリーム】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/aistream/2162078.html
+・楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/04/2000003742/
+・海賊版アニメサイト運営者に最長10年の実刑判決、ただしメインは海賊行為ではなく広告収入の資金洗浄（GIGAZINE）
+  https://gigazine.net/news/20261204-hianime-jailed/
+・Apple Payで一部の「dカード」利用できない障害、12月4日（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2162067.html
+・109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/04/2000003741/
+・自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭き</description>
       <pubDate>Fri, 04 Dec 2026 09:30:00 +0900</pubDate>
       <guid isPermaLink="false">morning-wave-2026-12-04</guid>
-      <enclosure url="https://tetu04190-lgtm.github.io/morning-wave-/episodes/2026-12-04.mp3" length="6207120" type="audio/mpeg"/>
-      <itunes:duration>17:14</itunes:duration>
+      <enclosure url="https://tetu04190-lgtm.github.io/morning-wave-/episodes/2026-12-04.mp3" length="6262848" type="audio/mpeg"/>
+      <itunes:duration>17:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>

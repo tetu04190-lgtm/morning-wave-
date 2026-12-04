@@ -1,68 +1,68 @@
-・運転免許証不正流用 無関係の個人情報を組対システムに入力か（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261203de85980
-・【動画】Pickup NEWS（12月4日）（NHKONEニュース|社会）
-  https://news.web.nhk/newsweb/na/nd-20261203de85939
-・エヌビディアCEO 半導体のう回輸出の可能性を認める（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261204de86031
-・安保3文書有識者報告書 非核三原則の理念維持を 見直し意見も（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261203de86007
-・遺伝性の乳がんの女性 着床前診断を申請 学会で審査へ（NHKONEニュース|社会）
-  https://news.web.nhk/newsweb/na/nd-20261203de86000
-・消費税 定数削減 野党は並行審議認めず 会期延長の見方も（NHKONEニュース）
-  https://news.web.nhk/newsweb/na/nd-20261204de86032
-・OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大（ITmedia AI＋ 最新記事一覧）
-  https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/
-・【オンライン・東京都】ChatGPT・Geminiで定型業務を自動化する「AI業務自動化」実践講座（ビジネス+IT）
-  https://news.google.com/rss/articles/CBMiTEFVX3lxTE5EMHhKZGpkWWdZYWlFMURfZHBWTkFoSkxLQTN5U2ZkLXQxWC1VaFZGTFFWTFhfRkZvNXpsbTllalpsU0R0YVFXYXJvZGk?oc=5
-・OpenAI、独自AI半導体を大規模導入へ ソフトバンク傘下企業と交渉（株式会社エクサウィザーズ）
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTFBCM2Mxb2xUVmx6RVJjY3lWVDFzMC1md2lQYUl4N1NwWGZXNXZ6Z3VHUFIyX2VQR0ItTXdKVnVmVEhqZUNKR2tLR2RJY1o0bldsdnc0cEFFdVV6ZUFFam5mVXFoQU1NTUN1?oc=5
-・安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ（ITmedia AI＋ 最新記事一覧）
-  https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html
-・【2026年最新】生成AIおすすめ比較10選！ChatGPT、Gemini、Claudeの性能を徹底検証（AIsmiley）
-  https://news.google.com/rss/articles/CBMiY0FVX3lxTE82dy1sZ3VMNHNRNkFzdjR0LXhqdE4tZkp0d1c3Q1VaVElDV2FuMmJ4OFhuM2VLSlNnaVlRUHFoaXhyejlqbW5vdEpZTnBmZEN3V3g5eUM1MWh6NXQ1amY1VGFwSQ?oc=5
-・企業のAI導入はどこへ向かうか――コグニザントが見る世界の実践と、日本企業の可能性（Ledge.ai）
-  https://news.google.com/rss/articles/CBMiYEFVX3lxTE40czkwNnNzSUkwcjBEeE1fd0V0NS11eEZ3Z0lSWVdWVFJFTWwyRVpCMHJqdTBkSkg5N2tVdzlVcU9KdDNPVVRMa3BxUnoxZjN6d3JLWmlKT1lnaDJwNzlUTQ?oc=5
-・【レビュー】iPhone Duoを開いたまま高速充電！UGREEN製スタンド（iPhone Mania）
-  https://iphone-mania.jp/goods-609539/
-・DDR5 48GB×2枚が2025年夏の8倍超で31万円に！メモリ高騰が秋に再燃（PC Watch）
-  https://pc.watch.impress.co.jp/docs/topic/feature/2161822.html
-・「サイバーパンク2077」をクリアできるAIがローカルで動く。汎用ゲームエージェント「Lumine 2」【使ってわかるAI PC】（窓の杜）
-  https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2161799.html
-・Apple、次の微細化はTSMCのA14（1.4nm）で初期顧客に〜A16見送りか（iPhone Mania）
-  https://iphone-mania.jp/apple-609526/
-・【西川和久の不定期コラム】メモリ128GBのミニPC「GEEKOM AI PC A9 Mega」でInkling 2 Miniを動かしてみた（PC Watch）
-  https://pc.watch.impress.co.jp/docs/column/nishikawa/2161659.html
-・古い「Photoshop Elements」やディスク書き込みアプリでWindowsが起動不能に、Microsoftが認める／原因は「PxHlpa64.sys」ドライバー、VBS有効時に読み込めず（窓の杜）
-  https://forest.watch.impress.co.jp/docs/news/2161592.html
-・カット割りもカメラワークも自由自在？ AIアシスタントと“壁打ち”しながら作れる動画生成AI「Kling 4.0」を試す（ITmedia NEWS 最新記事一覧）
-  https://www.itmedia.co.jp/news/article/2612/03/2000003704/
-・WireGuardがAIによる暗号解読の進展に対応しポスト量子暗号や「WireGuard v2」について公表（GIGAZINE）
-  https://gigazine.net/news/20261204-post-quantum-wireguard-v2/
-・Amazonがライフや成城石井など提携ネットスーパーを終了、一本化へ（ケータイ Watch）
-  https://k-tai.watch.impress.co.jp/docs/news/2161785.html
-・「耐量子暗号へ移行を」米政府勧告、Anthropic・OpenAIなど米大手8社が「強く支持」 CloudflareのCEO「軽く見ないで」（ITmedia NEWS 最新記事一覧）
-  https://www.itmedia.co.jp/news/article/2612/03/2000003702/
-・【今なら15％オフ】レスポンスが爆速になった「SwitchBot ロックUltra Max」と顔やQRコードで認証でき双方向通話やリアルタイム映像確認もできる「SwitchBot 顔認証ドアベル」レビュー（GIGAZINE）
-  https://gigazine.net/news/20261203-switchbot-lock-ultra-max-vision-doorbell/
-・2026年App Store Awards受賞の「setlog」「ダレカレ」、開発者が明かす体験づくりのこだわり（ケータイ Watch）
-  https://k-tai.watch.impress.co.jp/docs/news/2161649.html
-・片山財務相がベッセント長官と会談 為替など高い警戒感で一致（NHKONEニュース|経済）
-  https://news.web.nhk/newsweb/na/nd-20261203de85995
-・26年7-9月期【利益倍増】企業はこれだ！〔第4弾〕 36社選出 ＜成長株特集＞（株探）
-  https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zQV93QjI1cVBYUnVGNHZYNGpNV0Z2cVhvZFpGbV9QOEt3Zm14U0NwSFZjM1dja0FtOVoxcGJzdFB6NklMX254VDVyLUZtSkxhaXc?oc=5
-・外国人在留資格「高度専門職」見直し調整 年収基準引き上げ案（NHKONEニュース|経済）
-  https://news.web.nhk/newsweb/na/nd-20261203de85959
+・大阪 藤井寺 長屋から燃え広がる火事 消防“病院搬送者なし”（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261204de86419
+・「線状降水帯直前予測」“的中率”29％ 開始前の想定下回る（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261204de86257
+・“ロシア西部の核関連施設で火災 5人死亡” 国営通信（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261204de86536
+・三重 いなべ 遺体遺棄事件 自宅で妻の財布隠された状態で発見（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261204de86486
+・免許証情報 警察が不適正扱い 組織犯罪対策部門でなぜ（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261204de86079
+・ロシア艦艇が尖閣諸島周辺の接続水域を航行 ヘリの離陸も確認（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261204de86539
+・「Qwen4-35B-A3B」登場 約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/
+・【神アプリ量産】Claudeに頼むだけでアプリが完成、Install as appがスゴイ（ビジネス+IT）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BNTEtVTB3cGxkQ3VzbXdMbDRfOGd5RWJIdG1RLVozQW91a1VhVGNVMzR5cjlhN3ZvQkUzNzB3OUpiT3Y0RDRZZzhzamdmRl8zSW5r?oc=5
+・米政権、ＡＩ合意署名企業と会合 内部統制の導入期限設定（Reuters）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE12TC1ndWV6ZzJ0YklpX3ZwOTZhNHVHdkdHdlA3SEVYTThmMzI2ejNaUXBFWnVlLWt1NFNfTGdQY1dJRkNfbHJVWVQ3U21RQURLcFVMOXpEa3ZaQWNQcDB4eDdrRWk1c0M0eFBKbnBrTWZ2TlV3eXJEb3pZTmtBZG8?oc=5
+・横河電機が生産スケジューラ開発のフレクシェを子会社化、20年超の協業を基盤に（ITmedia AI＋ 最新記事一覧）
+  https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html
+・NEC、「Claude Code」を使ったモダナイゼーションサービスを開始（ZDNET Japan）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMTV9yam5mOW5vcndJd1pnUzhxSUV4Tzl6dUQ2MjBMSmFfNWtjSGJZUldPUXpkTF9SaWtQdFBqZkVfZmRHRDU1X1A1TTI5ZEUwdWUw?oc=5
+・ChatGPT Business（旧Team）とは？料金・モデル・法人導入の注意点を解説【2026年版】 - AI新聞（株式会社エクサウィザーズ）
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE94ZTRmZndPWGY1N0VYd2F1anVYZnZRbnlaUjdGT1AtLXZqTk45Z3NObGtvRk9pTnQwRGxvSkI5ZThZd3QxZ05Ia3BTMFRuTktKNG53bWxZbi1LVDJTYXVNOUs0Vy1yOWZEN3VFOUVhZ21yRmhq?oc=5
+・iOS27.2にセルフィーで年齢確認する新機能〜画像は即削除（iPhone Mania）
+  https://iphone-mania.jp/ios-609553/
+・300台限定のアルミ削り出し「HHKB Professional Elite」、先着で一般販売（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2162103.html
+・「HSPプログラムコンテスト2026」の入賞作品が発表／実用性の高いオーディオビジュアライザーソフトやオープンワールドのフライトゲームなど38作品が受賞（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2162112.html
+・iPhone18の3つの進化点〜バッテリー容量拡大とA20、9GBメモリ搭載か（iPhone Mania）
+  https://iphone-mania.jp/iphone18-609557/
+・古いCD/DVD書き込みソフトのドライバでWindows 11が起動不能に（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2162097.html
+・375作品から選ばれた11本 ～国際AIクリエイターアワード2026の受賞作を一挙紹介！【生成AIストリーム】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/aistream/2162078.html
+・楽天証券、情報漏えいの被害に補償へ 一律の見舞金は未定（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/04/2000003742/
+・海賊版アニメサイト運営者に最長10年の実刑判決、ただしメインは海賊行為ではなく広告収入の資金洗浄（GIGAZINE）
+  https://gigazine.net/news/20261204-hianime-jailed/
+・Apple Payで一部の「dカード」利用できない障害、12月4日（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2162067.html
+・109シネマズ、不正アクセスで「休館」 7日月曜、一部除く全劇場で（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/04/2000003741/
+・自動で勝手に掃除してくれる小型万能ロボット掃除機「SwitchBot お掃除ロボットS30」レビュー、ゴミ収集だけでなく水拭きモップの給排水まで全自動OK（GIGAZINE）
+  https://gigazine.net/news/20261204-switchbot-s30/
+・モバイルバッテリー、2026年12月時点のリコール・回収対象の製品まとめ（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2162042.html
+・京王電鉄 サイバー攻撃で営業利益見通しを20億円下方修正（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261204de86551
+・(株)日本ハウスホールディングス【1873】：企業情報（決算時期・代表者名・大株主情報・IR動画など）（Yahoo!ファイナンス）
+  https://news.google.com/rss/articles/CBMidkFVX3lxTE9YUFNadGFObFJZWGxlYlhVc2t2RXFUZDU0Q05hUHlmcVNYb0Z5b015M2RSWG1ZMnV6bkdYemtsaWlpb1NCWVdGV2tfWkx4RERDVUVkbmQwTUtxMllVQVVxcW12cE1zdk44dXNtNnRBeE8zTHZBUkE?oc=5
+・情報漏えいの楽天証券 セキュリティー対策が不十分（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261204de86547
+・【昆盈企業 FY2026 Q3 決算説明会】増収もコスト高騰に抗えず 粗利益率が6ポイント急落、営業利益は前年比84%減（BigGo ファイナンス）
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ydnA0b2JkVkJxNFRMa0lzaV9XcTE3bFRGM1RMY01hSE9GVXRISlp3NkNqTVh6akFoRnBmV0xwWnpINEZSOWtBcHNOcktvSUtmZno4NTVFcDF1Tm4tR1lteA?oc=5
+・円相場 日米の財務相会談あるも円買いの材料にならず（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261204de86518
 ・【マーケットを語らず Vol.258】業績予想はいつ当たり、いつ外れるのか。（フィデリティ投信）
   https://news.google.com/rss/articles/CBMie0FVX3lxTE92TnF1TnB2Tm5uaGR3Xy1zVV93Q05TRng5OW5sVUltVExHM0p5MG51eTV1MWpvcnFob3JRY2o3NjhGdTNiY1VRTzJSeHVrQ2p4d3BrYXdXZElGQUZEME9hOTRHWUVCOWxTUTl6Yi1zS2tGanhaT2VlTEFwNA?oc=5
-・クールジャパン機構「期限待たず廃止すべき」有識者会議が結論（NHKONEニュース|経済）
-  https://news.web.nhk/newsweb/na/nd-20261203de85913
-・12月3日に業績・配当予想を修正した会社はこちら（四季報オンライン）
-  https://news.google.com/rss/articles/CBMiV0FVX3lxTE1fSVY5dldwOXhiSlRBYU1tNU1FcUhsTWdNSG1OUlRHb3FUeGZlZlJYcFFsNnlBRGkwMHFoSDVpWWhpREhLZmdmUGszZV85S2ViN19xczJ2QQ?oc=5
-・千葉県印西市に「一番くじ公式ショップ」が登場 「千葉ニュータウン店」12月10日オープン（AMP[アンプ]）
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NTXNWVHlrRE1jbTZmLUljUzZnNVJMeGZvbEZwaTBPdEN1TDFGckRHakpwR3BSODM1SkJ1cUsteEo1amNfdGtHdFZUNHlfa1Z3WVdXekVaYXAtTWVaZ0hBTUh6b2MtdWs?oc=5
-・千葉県内の鉄道・バス・フェリー2日間乗り放題「サンキューちばフリーパス」早春分が発売。駅や店舗で割引特典も（Yahoo!ニュース）
-  https://news.google.com/rss/articles/CBMif0FVX3lxTFBwMzFJUk9SbS1nbm1XNDFHYWY1c0lrcDVvbEJLNHZTUlgzeHBiWTRNeF8xdHduWWt0WEYzajZWSnZZbU42V0tYQ2VFdU9XLWNxeEo4ODl3NTFKMWxKQzAyUndTZnFVUkU0UEgyVld3N2FFaXRTaGVJYXlCNXcwRGc?oc=5
-・貴重な白鳥の飛来シーンも！ 印西市・本埜白鳥の郷 小学生が白鳥守る活動を体験（チバテレ）（Yahoo!ニュース）
-  https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFBlWlo5WmRYTEl0ajRqM29WTFRCcXctTVd4dWl3YkxoZmctb3JLNFhJQ3Y2eWFEaFAyMEpCVG1UX2VSLVAybk1ZQzRNTGJyQ3FCNUZmODhsbldfRVlqVFVfekMtdzlnWlRSYjg4d0NIei13LTRuRWxVVTJ2NjVUR3A1RGdDMVZLLWhWbU9n?oc=5
-・第16回科学の甲子園千葉県大会の結果について（千葉県公式ホームページ）
-  https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1pHR1RJN0E3T3llNUFZa0wzazIyeVpubzBNOEdycUFILWNWOGFYX1dJaXMxQ2d4amthZWtWNmNWRk14bTBJdVA3NkVzZmVlUEVsRkFMbENzV0xZN3dqRk5ISmM5SDlSMVA4U08yemJOQzRjSXFTbU1zSnBtek41amt1Y1RtSUZPek9KelZKVQ?oc=5
+・千葉県の雨雲レーダー(実況) / リアルタイムの雨雲（tenki.jp）
+  https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UYzl4RVZjSUlJaTd3S3R3QnppUDdkeG5DeFQ3Wmtuc3lGWEhnZHBlNEpIYXNNNnU2ZmdZZjdPUlVPQQ?oc=5
+・「一番くじ」の専門店が千葉ニュータウンに登場！ 『一番くじ公式ショップ 千葉ニュータウン店』 2026年12月10日(木)オープン（ニコニコニュース）
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE05STE2M1J0c0NYT3AtUVo3OGVKWDc5TlN1akh2MzUtUDBTZ2t0UEtxQTJYMlNtYVR2ZElva0dmMVFYSmtkX2RhZjRuenRuR0xZUFhITWlpd0d5WW1SeHBZVWpMTENFVjM4?oc=5
+・印西市、インドネシアと台湾の生徒を受け入れ国際交流（Dellows News）
+  https://news.google.com/rss/articles/CBMiR0FVX3lxTE4zOHU0YjYzVXVCdHhrRDBNaDlfaG5JaTU1MzBOSkMxX1hKSkZ6UFBxSGpQN0R1VFZSdjFQS0VfT01fV0JHX3NB?oc=5
+・袖ケ浦市で自動運転バス 公共交通の維持に向け実証運行中 一般客乗せレベル２（ｄメニューニュース）
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxNTU5lQi1ValpiRWstY0xiUVBxOGQ2czZCM3NCSHdNT2I0MGFSaUdXTGJpYnM4blN0Y1pjM2UwamdGSXJfakFNd2pybi1aSnhRLVFFY2M0VFpMRVpXNm9EWnhTMlhlTEp6ZjBaN21YX0UyaDVoT3JnYlZSS2ZhR1hqejVVSlFwMWPSAYcBQVVfeXFMTU1OZUItVWpaYkVrLWNMYlFQcThkNnM2QjNzQkh3TU9iNDBhUmlHV0xiaWJzOG5TdGNaYzNlMGpnRklyX2pBTXdqcm4tWkp4US1RRWNjNFRaTEVaVzZvRFp4UzJYZUxKemYwWjdtWF9FMmg1aE9yZ2JWUktmYUdYano1VUpRcDFj?oc=5
