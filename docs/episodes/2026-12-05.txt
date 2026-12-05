@@ -1,0 +1,68 @@
+・政府 社会支える「エッセンシャルサービス」にAI導入加速へ（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261205de86700
+・群馬 館林 2階建て住宅で火事 1人死亡（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261205de86715
+・米エヌビディア「内部統制に重大不備」四半期報告書提出できず（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261205de86663
+・神奈川 横須賀の住宅で火事 1人暮らしの70歳の男性死亡（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261205de86714
+・【気象解説動画】季節外れの大雨に注意（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261205de86680
+・【動画】Pickup NEWS（12月5日）（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261204de86577
+・ローソン「鍋さばきロボ」が調理したラーメン発売 スマホで注文、店内調理 3店舗限定（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/
+・OpenAIとSalesforceが提携拡大 ChatGPTから商談更新、AIエージェント「dots」にも対応（ITmedia エンタープライズ）（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBFakJKV1ZZQ2txczFmaWd3Qzk1dGVmRTVUdnk3djFVVU9YUXNyeXlSeWVoNW9heXVrU1RhLXNvZ25Wd0N5S1RJOXBLdnJmNVF6N3JCZFQzR1NXSlV1RW5rYnJZZHF6VHh2ZWJzOUtILXowR0FwU3pMdlA0Ri1LeXM?oc=5
+・政府 社会支える「エッセンシャルサービス」にAI導入加速へ（NHKニュース）
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhcjZlb1lXRkZiaEdmZlBMV19WYnRmbldENEp3NjdkT3F1aERRczlPWk1jSjZkcUFiTF9LSThGVU5YcUpnMFdKcmR4bEdRN3hJWU5NaW9obklhVVZubXJj?oc=5
+・ClaudeがApple Watchでの音声対話に対応 全プランで利用可（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/
+・欧州委、研究における生成AI利用指針を更新 エージェントAIに関する指針を追加（科学技術振興機構（JST））
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeHFZV1pUdWRJODVDcG5zUFJGSGZ0eUNQQXE4cVpoLXc4WVFxM3hCWWNhRlZLVDBIcC1BeFFkWjhtOV9jQlUzdVZLb1I3eHJBbHhzQ0MzR1I5ek9LLWZIX1pJaDY?oc=5
+・AIエージェント導入企業の99%がトラブルや「ヒヤリハット」を経験―EY調査（財経新聞）
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qOXphY3A0VDUtZGNnU1FPYnZsbTJxYTE5UWoxcWxZUmtyOE5rajRjNE11aE9CZXJXM2FEcHpnYUprazlOOS10MjRLRS1XNHdyYWx6d2xDNm9RdUxDRVl1UkFKWEhMd3Bf0gFoQVVfeXFMTWo5emFjcDRUNS1kY2dTUU9idmxtMnFhMTlRajFxbFlSa3I4TmtqNGM0TXVoT0JlclczYURwemdhSmtrOU45LXQyNEtFLVc0d3JhbHp3bEM2b1F1TENFWXVSQUpYSEx3cF8?oc=5
+・バフェット氏が96歳で死去〜Appleを信じ続けた大物投資家（iPhone Mania）
+  https://iphone-mania.jp/apple-609603/
+・【今すぐ読みたい！人気記事】新機能が少ないのに更新すべき？Windows 11「26H2」の中身を確かめた（PC Watch）
+  https://pc.watch.impress.co.jp/docs/topic/readitnow/2162224.html
+・文脈を理解して誤字を自動修正できる無料テキストエディター「CorrectNote」v1.20.0 ほか【ダイジェストニュース】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/digest/2162215.html
+・Siriは機内モードで使える？iPhone17 Proで9項目を実機検証（iPhone Mania）
+  https://iphone-mania.jp/manual-609561/
+・【今すぐ読みたい！人気記事】AIに丸投げしたら1日でできた。ミニPCで作る「サブスク不要」のAI監視カメラ（PC Watch）
+  https://pc.watch.impress.co.jp/docs/topic/readitnow/2162223.html
+・「HSPプログラムコンテスト2026」の入賞作品が発表／実用性の高いオーディオビジュアライザーソフトやオープンワールドのフライトゲームなど38作品が受賞（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2162112.html
+・YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ 歌声のAI模倣を検出するツールも（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/05/2000003748/
+・「ダーリン」と呼びかけてPC画面上から元気をくれるDesktop Mateの新DLC「OИE」を使ってみた（GIGAZINE）
+  https://gigazine.net/news/20261205-desktop-mate-one/
+・Apple Payで一部の「dカード」利用できない障害、12月4日（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2162067.html
+・ZOZO、取引先1506社の振込口座情報も漏えい 開発環境、顧客データはマスキングも他は対象外（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/04/2000003745/
+・AmazonがKindleやGoodreadsなど複数部門で人員削減を実施、「Goodreadsの全エンジニアが解雇された」とのウワサは否定（GIGAZINE）
+  https://gigazine.net/news/20261205-amazon-lay-off-goodreads/
+・モバイルバッテリー、2026年12月時点のリコール・回収対象の製品まとめ（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2162042.html
+・政府 社会支える「エッセンシャルサービス」にAI導入加速へ（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261205de86700
+・来週の中国主要企業決算 なし（株探）
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yVHloSjF1aDc3Wm9vN18yUzdqNmVoc2FueTBLc2ZkbUc3aFF6U21iOE5hUGRtQm1FLVE3SHIzaEZrTlFiSFFfUmJmVjgwOHpZODJfcHlWS1RkeDRQS1oweQ?oc=5
+・ナスダック株価指数 2％超下落 AI関連銘柄に売り注文広がる（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261205de86664
+・来週の米主要企業決算 ブロードコム、アドビ（みんかぶ FX/為替）
+  https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hSFBDWlV1RTAwSzlJVWgzTFJhVzdyOVJ6bUlNWjd4LXZmdTB3U2RVWHpvY19vd1pkcXd3UTUzbHNmOG5MQWtnYQ?oc=5
+・米エヌビディア「内部統制に重大不備」四半期報告書提出できず（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261205de86663
+・センチネルワン、決算受け大幅高 企業によるセキュリティ基盤の需要が押し上げ＝米国株個別(株探ニュース)（Yahoo!ファイナンス）
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxQRC03eUZuSnAwTVVZY3E1bmM4ckpMckd5aWpFUGgzXzJtbklXZ21TUWdmSDBGdTFoOXp5NVBZQThqZF9PWFQ0NHBOM2t0dGtTa2lrUGV0dEJLek1zbndjWktHb0swXzlwbUpQZXFIQ3F5VEJWbDVBZ2lkWkx6R19mYnJWYTBsMlk?oc=5
+・【印西市】2026.12.04 人の流れは街の個性。一直線に動けたら、どこへ行きたいですか。（選挙ドットコム）
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1d1REMVdCRmFvdndkWnU0WHNlWUpEYjI0UDNsTW53WjNaM0tWM0o5TGZLSXVWQlF3Y1VhV0w1Q2plZzg5WUJOby1vUkN1bGNLandJRkNUWUxmazBDc3JZ?oc=5
+・千葉県の過去の天気(雨雲レーダー・2026年12月)（tenki.jp）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rblhPWmNNaFY2QW5NclVZcVdYQVh2UlgtSnpRWVVOZUI5aVJYOEpwS0NfcndONkFqS1diUFJUUzR1YlN4RzF2M29VTkcyeWVlVXU0?oc=5
+・☀️太平洋側は広く青空（ウェザーニュース）
+  https://news.google.com/rss/articles/CBMicEFVX3lxTE5RZVo2cThDeWU5c3pOZnVTZnQzVGZtSGc2Nm9PeDh2U21EeF9scko5b2VKS2dtQjRaVEtELXQzbGJONzladkt1TDh1YzJrcTlmT1J4UF9MR3hLUk1DZUZ1MmtOZTl4eUJveG1SaGViSTc?oc=5
+・千葉県の地震情報（TBS NEWS DIG）
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QUTh3ZTdDQXlYTjNCUmFhQ3NKXzRFX05VeFhYaW8zS195MEhHV2V6ZHlBV0tlVWJma0FGanhkVkdaOFpMcnZhdXAzVEFlNnJpQVBFdWVVcmFnUFhtYTFWek5aZmQ?oc=5
