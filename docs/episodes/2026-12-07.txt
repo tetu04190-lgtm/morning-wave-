@@ -1,0 +1,68 @@
+・前線は8日にかけ停滞 午後から激しい雨のところも 厳重警戒を（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261207de87443
+・福岡 駐輪場刺殺事件 強盗殺人の疑いで49歳容疑者を再逮捕（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261207de87557
+・片山財務相 消費税減税法案“支援金本格導入時 最大28万検討”（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261207de87509
+・イオン爆発 地震後もタンクの遮断弁開いたままガス供給続く（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261207de87530
+・【動画】Pickup NEWS（12月7日）（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261206de87320
+・イスラエル野党党首が政権樹立で信任投票へ 首相側 阻止の構え（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261207de87431
+・AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/07/2000003717/
+・Claude Code「今後確認しない」の意外なワナ 公開リポジトリ1122件で認証情報の漏えいが発覚した理由（ITmedia）
+  https://news.google.com/rss/articles/CBMickFVX3lxTE9HcnhIOHA0OEJkWnJ2Rm4tekhvMUJWakl4Sl9vTTRPN05iX3k3MWZwV2FZYzlQcjRCWElaVmZaMlVWQkVINzFiRV93VndJRVpjYWJKTjEwTkRzZHZPelYyYlNKa1BXQl91QkkwS2gtTmU1QQ?oc=5
+・韓国企業の44%「AI普及で新卒採用を縮小」見通し…大企業は採用選考でのAI活用力評価、導入・準備9割超（亜州日報）
+  https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhOEJDd1hJNU8wakdBSjZOM0lyMHh6RlNWS3dCRXJEU1VMbUZuaXlVX2daZ1FtaHNzNjdCVVFYODRmMGsxWTBrTjZpX2dSekhjM3FCODlUd1hxQ3lo?oc=5
+・歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758/
+・米国・欧州で相次ぐ「エコな生成AI」: チャット100回で1本植樹する新興も（オルタナ）（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1qLUdBVmQ2WTlabEE3WkZadWlCb3R0ZGt2SmY2em4teVd4MTRleUd4bUg5dEZFZWVCZElvYVBzLUNOMTYxWkRMWnFZbVBrZzBsejUzMVg0X3VkMTJYTGJzZnRsVzBGQ1AxVjRRTHJfdlVrYS1PeDBYd3Q5VDJiOFk?oc=5
+・AX支援会社カオスマップ2026を公開｜30社を5カテゴリーに分類。AI導入の効果に「売上や利益の向上」を挙げた企業は3.9%（山陽新聞）
+  https://news.google.com/rss/articles/CBMicEFVX3lxTE4ycjR3cTZGY3pqQzV0dzdocVluOUFHUzZkTlN3Mk4xcGZzcVNNdXRmNVF0UU9mUEM3dTdmUlZ1WE5uNmFXN2dhbzB4WjQzWDY1YlpNZWg5dTdjOW00TWVSdnl4emtzR2JtMEpsSGI1SG4?oc=5
+・Apple Watch SE 3とSeries 12、健康機能に3万円の差（iPhone Mania）
+  https://iphone-mania.jp/iwatch-609689/
+・【本日みつけたお買い得品】HHKBやREALFORCEなどコンパクトキーボードがAmazonでセールに（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/todays_sales/2162385.html
+・CPUで動く「Direct3D」のソフトウェアレンダラー「WARP」、アプリと一緒に配布可能に／「Windows Update」を待たずに最新の機能・修正をユーザーへ（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2162340.html
+・iPhone Duoを本日受け取り可能なApple Storeを調査【12/7】（iPhone Mania）
+  https://iphone-mania.jp/iphone18-609688/
+・国産LLMの生成が最大約2倍速に！LLM-jp-4.1向けドラフトモデル（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2162361.html
+・【Excel】よく使う複雑な数式は“自作関数”にして効率アップ！ 自分専用ツール集を作るテク【残業を減らす！Officeテクニック】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/offitech/2162457.html
+・AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/07/2000003717/
+・日本のデータセンターに約3兆円を投資するとオーストラリアのAirTrunkが発表、東京・大阪をはじめ各地に約900MWの容量を確保（GIGAZINE）
+  https://gigazine.net/news/20261207-airtrunk-invest-3t-yen-japan/
+・グーグルが次期OS「Android 18」発表、初めてのβ版。正式版は2027年4～6月へ（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2162406.html
+・松井証券、楽天証券からの月間国内株移管額が6倍近くに 8割弱が漏えい発表以降に集中（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/07/2000003763/
+・広告ブロッカーと連携しiPhone・Androidのセキュリティ確保が誰でも簡単にできる「AdGuard VPN」使い方レビュー、ブラウザだけでなくアプリの広告も削除可能（GIGAZINE）
+  https://gigazine.net/news/20261207-adguard-vpn/
+・au、山口県で移動型店舗「au SHOP CAR」を展開 スーパーなど4カ所で出張サポート（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2162434.html
+・株価は小幅な値下がり 半導体関連銘柄を中心に売り（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261207de87632
+・YEデジタルがストップ安気配､27年2月期業績予想を下方修正（四季報オンライン）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE9uZVl5M3ZlUThMQmh1ZVhSM01BSEpqaXdLMDZ3T0s4QktOUzdsaU1wMVZTa1JFOVJkTGI1eDBCcTBDcjZGNWNrdnR1Z0FkNVJILVJDLVg0VQ?oc=5
+・109シネマズ 不正アクセスで休館 街の人からは不安の声（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261207de87546
+・パナソニック ホールディングス(6752) 業績予想を上方修正。AIインフラ関連では生産能力増強も織り込む（QUICK Money World）
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hRGotdjVCTWZZR0RkZ2VqeTFZRkNpdnF5clBtUmZ0ekZ3NDVYWDkzMGJSQ1RLRVJkY1RNcG9WWExCNU1JRnNtY3lTR1lSTWJEeGQ2ZzJ3?oc=5
+・【きょうのおはBiz 12月7日(月)】釧路港 マイワシに異変（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261207de87505
+・日経平均、27年末に7万3000円 利上げ加速で銀行株に注目（日本経済新聞）
+  https://news.google.com/rss/articles/CBMifkFVX3lxTE84LXBLTmxmWDRoalBFbnF2RnFaVWFjck5BZUJMSGhrLWxhVVhNX0lQZjk3ZmExYkJHY2JQTnQtQ1RQRmFwNms5X2hmZVFMSE9HSXhjUV9ZV3I4X1ZubWgtblczajJpZXRmNGhoSzAzZzN1dHBudXpEZmc5YXh2UQ?oc=5
+・京成電鉄と北総鉄道「チーバくん」駅名に 千葉県のマスコットキャラ、20周年記念（鉄道プレスネット）
+  https://news.google.com/rss/articles/CBMiXEFVX3lxTE95elFicWpwRzRUTlcwTFRzc1dVbnhHRjJXeE5SanBWRGFPcGdsNEJ5VDg1Y2RKenl5alpTTURDWkdIdXV1SUp0YTcxVTVDdU9DN2NsVnoxY3g0bXJm?oc=5
+・千葉県の過去の天気(実況天気・2026年12月06日)（tenki.jp）
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wUG1FUk4zSXlPZjZ0MEVmQ1JlTTl4OGhjMG5GVDlzOE95YzR0Mi1WYkhyLWxPbEotTW1fQU1UazIwVU1jbTRzME5LcmJxaldHWDRlNVBjNXRKUQ?oc=5
+・部活動地域展開DXアプリ「b+（ビープラス）」にEC機能「bSTORE」を搭載。先行して千葉県印西市の地域クラブ「印西NEXUS」がオリジナルTシャツの販売を開始（PR TIMES）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTFBCQkdUUEpEc1ZRakljT3UwNG40SHlTU1lYQ3FpMGswR2llTWt3c3hJNXlDOGxabEpvT2lNM2huQWo1UmJxNlVRUlZQOGs1akl5dGRYUHFYcmpSLVo2SGZwNUtPblZIRFM3N2c?oc=5
+・10万㎡の千葉県新庁舎 配置2案を提示 事業費1250億円（建設通信新聞Digital）
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTE44ZDNEWkpDTV9waW8xOUFISHgtTVVFNF9HZWdZOUV1NHBqNDdlYWlObk1jWmZNNDBTVzZpSUJKY2FNNGtMZ3g4aVVBS0s4RS1hdkN0TGR3?oc=5
