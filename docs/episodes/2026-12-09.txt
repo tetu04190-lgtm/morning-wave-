@@ -1,0 +1,68 @@
+・北朝鮮から弾道ミサイルの可能性あるもの発射と発表 防衛省（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261209de89050
+・【速報中】日本航空や全日空など5社 システム障害 欠航 遅れも（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261209de88931
+・福岡県議会 百条委 元県議会議長の国会議員 証人尋問求める声（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261209de89015
+・広島 安佐南区 歯科医院で2人死亡 院長を拳銃で殺害後に自殺か（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261209de88760
+・大阪 落雷で取り残し事故の観覧車 安全対策強化 1年ぶり再開へ（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261209de89000
+・働く人の休息時間「勤務間インターバル」議論 厚労省審議会（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261209de88985
+・「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/09/2000003868/
+・Anthropic、「Claude」での暗号解読を禁止（ITmedia）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE1xX3BfcHRaYnNoS196V3N4WWJGZVJJZTJNZ2IxNFhLY08xVWZGMGo5VXkyMkZzRFV5MWRUeENWS0hnN0NoN3E0eTlrY094aDBGdWZweW4yR1dzNXZNNW85LWY4OVRKRkNsQ1E?oc=5
+・愛媛県、国産AI開発企業と連携協定 県内企業へのAI導入に協力（朝日新聞）（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFB1cVEzUDBETW1qQVNFaU5vc19YeGRLMzFnQlhkdEV1dXRrTHlCXzZobXFaU0FUMTFKNWtDelI2ZzRNbHlKcHJuMDNLOXVnY1A3c1Nrb01UeFBzbkVMQWs4UVpWT0RjZUxKeG9teTVUTUFnYWdkUUlGdVRxRE5NdWs?oc=5
+・Google、画像生成AI「Nano Banana 3」発表 無料ユーザーも利用可能（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/09/2000003851/
+・Google 画像生成AIの新モデル発表（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpZTZJWDM3c0hVczRSeGsxRGhuUlpwd0xzVnVreW5jdXhDZGM3LXFIQ3RDRHJHeld2S19ybkhkX2NCUWlqcHptVGd6OWMyRHp0?oc=5
+・プレスリリース：AIエージェント開発会社カオスマップ2026を公開｜30社を5カテゴリーに分類。生成AIを導入している企業は44.0%に（PR TIMES）（毎日新聞）
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2cUtTaGFXaHJJbVMySWpWcm9xdXB6d0hhdVQxby1zOEhQZUdYQTg1SFJnMXppcUZ2bFBYTmk4S3VKTTkyNWNhaEFGYTBEbGtYajVNUEo5TnBEXy0tR3kxSzI3dVhSVlNz?oc=5
+・iPhone Air 3の開発計画なし？Air 2でシリーズ終了の可能性と理由を推察（iPhone Mania）
+  https://iphone-mania.jp/apple-609817/
+・Claude Fable 5.2が5時間未満で準惑星候補を発見、公開データを再解析（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2163289.html
+・人間が100％書いた「SQLite」はv3.54.1が最後に ～AIによるバグ報告の“猛攻”を受け／開発者が海外テックメディアのインタビューで明かす【やじうまの杜】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/yajiuma/2163101.html
+・iPhone20 Proの4辺曲面ガラス実現へ！？Appleが新特許を取得（iPhone Mania）
+  https://iphone-mania.jp/apple-609815/
+・「重み」を学習した基盤モデル「Theta」登場。何ができるの？（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2163265.html
+・AIエージェント「Hermes Agent」がv1.0.0に到達、ベータ版を卒業／デスクトップアプリとWebアプリを一新、「Hermes Cloud」のマシンとも連携（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2163214.html
+・不正アクセスで休館の「109シネマズ」11日に全館再開 チケットは窓口と券売機で販売、オンラインは再開未定（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/09/2000003871/
+・ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式（GIGAZINE）
+  https://gigazine.net/news/20261209-bitcoin-cryptography/
+・Google Picsに「Nano Banana 3」、レイヤー編集に対応（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2163249.html
+・国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか 新システムへの移行直後に被害（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/09/2000003869/
+・画像生成AI「Nano Banana 3／2.1」のどちらの画像が好きかを投票する「Nano Banana image vote」（GIGAZINE）
+  https://gigazine.net/news/20261209-nano-banana-image-vote/
+・JALとANAで9日午後にシステム障害、一部便で欠航や遅れが発生（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2163272.html
+・エネルギー・金属鉱物資源機構 機能強化の改正法が成立（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261209de88964
+・令和7年度決算の概要（高速電車事業会計）（札幌市）
+  https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeFhTMHctWTJoR1J4OEktdzhGSV9oeEd6cldvYlh1M2xDbDZjSVZNUGc2b2QtdXF6UGZsamxodnFrUXJJU094dFZJTnFGa25KaVZEc0pKVG9iUmx4UGtOOFpiRjlReElDR1M5enpCSk01dENrQW1fYnBjNWRMbzlTWVBVQjZKVFJv?oc=5
+・三井住友信託銀行 住宅ローンの「5年ルール」など廃止へ（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261209de88908
+・｢業績が順調｣｢財務は良好｣に限定して見つける！高ROEトップ50（四季報オンライン）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vZmx5Q0NpbFdkSS1EWVJIckhXV0lLS3NQbmp1UW9SUlBUb0EzQTZYVFJoMV9QVnM4ZjNvUGg1U2RXMmUyUUh2UFgxR1NTQl9HRGdEUkkyWQ?oc=5
+・PASMO 西武の情報漏えい受けAndroidアプリへの移行停止（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261209de88852
+・ダイサン（4750）、足場の施工サービス事業が堅調に推移し上期売上高は連結決算開始以降で最高 新規連結子会社も寄与（ログミーFinance）
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KbzdlRzB2aHlmT0RPblE5cV9QYTd0RFZzR0VrLTJnOXRBOU41aW45LUxfSWx3Yy00bVpVNmRoLXBJRmR2QkFLYl9PUVN3NXVYSXc?oc=5
+・ガリバー千葉ニュータウン店の店舗ブログ（中古車のガリバー）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1TUlF0dEpuVVJnai1kT0VPclJUQnRBQXRVQXRFLTZndUthbGt0aVdBd1V3cU5EQ0c3N3VYY0Z0aFlqcXB0SzQybFJWaTBzR3VvcGoyWmRQeDZKa3VHdlZhUjNZUm5NSEoxc2ZSYXJCRHhEeENkVVFlY05TU1ZJZTQ?oc=5
+・【12月28日まで！】オンデマンド交通「のるーと白井」の実証運行について（白井市）
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxOaF9hNkhnTDZfRW9KQnhhWjA0b1JrSzN1bmdTcjNhY3A1Q01LUWZDRnN0WEJORUt6R2thcjBUWS1fcTJzNHBFMFVuMnZpOUktQ2xocjNVb1l6bkFHT3NVLUhvdTlBdVNVY2xsT0FEUjRyQ0ljLURzcnY4X2hIRlhsbEVEZVlxdw?oc=5
+・千葉の駅前に「巨大データセンター」…住民に明かされない中身（現代ビジネス）
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FSmFmUVRidEJLWEpvWFl4QlUxNFdmeWZjSDdOdUxuQkgwdmJIM2lzYk5BUHAyZjN3ck1ZSzlqQU5pZHV1SU0xcmN0ZWJHT3RhS2tHZDRaNXo?oc=5
+・銚子(千葉県)の過去の天気(実況天気・2026年12月)（tenki.jp）
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BSEhqdzVIdm1GR3liSHJZX2duNUlwc3JaNzlUVF93UUFBNUdJLW1LLTZqS01BeTFEZ1UySGxwUkhNMHBtampQVWNTZ0VlWExJS2ZFbllvZHhRVWR5ZUE?oc=5
