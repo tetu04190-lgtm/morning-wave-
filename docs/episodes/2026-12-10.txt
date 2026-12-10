@@ -1,0 +1,68 @@
+・100歳 要介護5の母親殺害 80歳息子に拘禁刑5年求刑 【詳しく】（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261210de89442
+・広島 歯科医院で院長と患者死亡 受け付け後診察室で事件か（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261210de89722
+・陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261210de89778
+・日本版DBS 稼働までの情報管理方針案示す こども家庭庁（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261210de89784
+・福岡県議会 金銭授受問題 「百条委員会」で初の証人尋問（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261210de89733
+・新幹線 年末年始の混雑は？ 下りは12月29日が予約ピーク（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261210de89431
+・【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス（ITmedia AI＋ 最新記事一覧）
+  https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html
+・アンソロピック、Claudeの有害な振る舞いは事前学習データが一因 安全性訓練でも残る（ビジネス+IT）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE1peVBnTjZhTjY5QWNhUC1Uc3lFc0hCeWlGekRaVjAtOGZkWkZnVmdBekJHWGZ2Q0dzWGFfbVZuaXR0cHlFTVB3SVhVZ2pKeVdFVVJF?oc=5
+・生成AIを導入した企業に忍び寄る「AIっぽさ」の罠（IT Leaders）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE11VnVxeHV6WVdHZDFhZm9iY0pwcE9lTU5qWHM5NFNoaWZ3QXlYVDBsVjBSMC1kcmEtOVZXX0dkOHZvdUxaNkcwOU8zRTVvMW1ZLWFV?oc=5
+・経産省「高市政権はフィジカルAIを一丁目一番地に」 始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/business/articles/2612/10/news088.html
+・アンソロピックがClaudeに「Explore」、同僚のAIツールを探して自分用に作り直せる（ビジネス＋IT）（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFB2NjJqMFFienBYaFRuWHgxbERITVZBUmt0cFBxYXpJSElybjNaLVFXNER6bTNVQU5KcGVaanh2ZTZCWTZOOUh3bG1vdWZNdll0ZXJBQS1XUU8tUk42REhYR1VhVDNfY1hXN2dKdDgxc2wyVDZHaV9ibFJMWllfd3c?oc=5
+・「AIエージェント」を他社はどう生かしている？ 全国62事例の「用途＆サービス名」Excelリスト（ITmedia）
+  https://news.google.com/rss/articles/CBMickFVX3lxTFBmWi0zNkJKSm1oNk9oaG1nM2hNQWRrUk12M3lTUy1KVDhZRy1kRW56ak15RFBtY2hTclVFSzVDLW4yZGJZRGxCUkM5UGxPdTAycF9lb2c1Z2Y0LVRwVGRiVEhsbl9DYnd6RkY5eFBQNzFPdw?oc=5
+・povo、データ使い放題24回分を18,900円で期間限定発売（iPhone Mania）
+  https://iphone-mania.jp/carrier-609893/
+・「Qwen-SVG」発表。画像・動画・文字に音声まで、1つのコードで生成（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2163822.html
+・Rust製で高速かつ堅牢な無料の縦型タブファイラー「Arke」v0.12.3 ほか【ダイジェストニュース】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/digest/2163795.html
+・Rakuten LinkがiPhoneのデフォルト通話アプリに〜有料通話の注意点は？（iPhone Mania）
+  https://iphone-mania.jp/carrier-609901/
+・MSI、目の疲労具合をチェックできる120Hz対応24.5型フルHDモニター（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2163635.html
+・老舗カスタマイズソフト「いじくるつくーる」が約10年ぶりに復活、Windows 11に対応／AIによるテストで開発を再開、プログラム全体をUnicode化して作り直し（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2163478.html
+・電池もモーターもなしで動く電通大の謎ロボット、その動力は……カイワレダイコン！？ 開発の狙いは（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/10/2000003908/
+・無料のLibreOfficeのダウンロード数と寄付数が過去最高を記録（GIGAZINE）
+  https://gigazine.net/news/20261210-record-number-downloads-donations-libreoffice/
+・グーグルのGemini「シンプルガイド」がiPhone対応――声でスマホ操作を支援、0.75倍のゆっくり会話も（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2163787.html
+・Luup、「私は飲酒運転してません」ラッピングのキックボード展開 年末にかけ注意喚起 夜は光る（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/10/2000003927/
+・コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため（GIGAZINE）
+  https://gigazine.net/news/20261210-kodak-microfilm/
+・楽天モバイルの「Rakuten Link」、iPhoneの「デフォルトの通話アプリ」に設定できるように（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2163769.html
+・学研に不正アクセス 未成年者含む個人情報のべ約260万件漏えい（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261210de89786
+・12月10日に業績・配当予想を修正した会社はこちら（四季報オンライン）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE5VZHNORURXOXRFREowU1JxbF9qYnF4X2N5WmxVWWR2SW1mMGtlRjJkTUNjYTdfSEtEbjhDeG1zNWt1RHRhMUlYY3ZUWXo0MWJmc0VKY2RXbw?oc=5
+・東建コーポレーション サイバー攻撃受け今月の決算発表を延期（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261210de89650
+・日経平均は472円高、主要企業の決算や米CPIなどに関心（株探）
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnTC1UbTdkRHc2alBnZUlwdnc5UWk4TG1iOFgtMDZmOXlQTFIwZ1lvVmI0NG8wMUQzaHdMV1RGNGJQcm9KRktiRDV6T1RKU0w0X2wtVE4xUjA3aFdnRTQ3YXZ3?oc=5
+・出光興産のカーシェアに不正アクセス 氏名など個人情報漏えい（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261210de89574
+・東建コーポが決算発表延期、ランサムウェアで仮想化環境暗号化 バックアップ一部破壊（ビジネス+IT）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BUVZRZUV5cWVvNzhkcHlZOFMxMzZTUDRGUnZWU1c2NVBJel9zQXg2TWdlck5TM0NiVGZSbjJ5bHc4SHVody1QV3BsOHBFbEF6NC1r?oc=5
+・【第1回】印西市の駅前データセンター問題 ～千葉ニュータウン中央駅前の建設計画、そして住民訴訟へ～（選挙ドットコム）
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iNzB1MHQyYUpCa3RocVAwWE1nVW9hU3BXRVJYSXdUR2Q2d2JsWnA1RkMydE5jYmFTNm5IbVZLRGYwOHNzd3VSOWh1ejZZR2NxVlhEVF9wckxIcDVmTEtV?oc=5
+・環境省、千葉県旭市沖で初の海洋環境調査 2027年6月にも開始へ（ウインドジャーナル）
+  https://news.google.com/rss/articles/CBMiREFVX3lxTE1nQ0syMXV1RDZyeFBNY0hhdFRCcnhXVk0yM0xya2JqWThXSTJxNWdjUzN4WXMwZURyMVNJQWlOb1A3T0lB?oc=5
+・新着情報“スペイドF”2012年式ダークバイオレットマイカメタリック入荷しました！（中古車のガリバー）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE5XQmw4cXc2NmtjREFVT1ctVWxVamFnWm12cDEzTTVVTGlnUUh5THRfc0RhQjd6Yl9KSGV0bEwxSWV4VUVBdWV6RUtKRUgxZkJFbHNTdXRpaTB5eFpXT0poTDJBZnhIQWtUMnNLYi1sOHM5dUZULTJlTHJIMkppR1U?oc=5
+・【千葉県】12/11の天気予報（FNNプライムオンライン（フジテレビ系））（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBPTGFQNEZ0V1RHZHNHSHkzNnFVX29qWngtSDhjNnFUU0ZOZk9mRUtKWHFsd2k0em16NTFyVXF5N3M3MEE2M0VLYU5Kb3NIVUlRbTRNc01uYjE5MmRwVkp5ZHNWV3ZyTU1PeXpibDFjMXZjOFBQNVVic1hSRTMzck0?oc=5
