@@ -1,0 +1,68 @@
+・佐田岬沖 小型機墜落 水中カメラ調査「機内に人影らしきもの」（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261213de90901
+・ANA系の航空貨物が受付停止 不正アクセスの影響で（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261213de90915
+・相続人なき国庫帰属の財産1285億円 2年連続で1200億円超に（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261213de90787
+・アメリカ中間選挙 下院は民主党 1990年以来の大勝で確定（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261213de90845
+・一時自力航行不能の旅客船「飛鳥2」横浜港到着 けが人などなし（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261213de90835
+・イスラエルで新政権への抗議集会 一部で混乱も（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261213de90909
+・Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/13/2000003981/
+・【時短革命】Claude「神コネクタ」4選、毎日使うアプリを連携→ここまで世界が変わる（ビジネス+IT）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0RzFfSGtlMVhESllKeXVRcU94eEhCaGpGMWMzRmhhV2NYS3hCUWRON1ZaMllkakptclpFY3dIZ19PZ1h1RE5UTEgyQzlUMzRtWjUw?oc=5
+・プレスリリース：AIを「導入して終わり」にしない。株式会社Meta AX、FDE型AI導入支援の「現場診断」を先着5社限定で無料提供。2027年1月末まで受付（PR TIMES）（毎日新聞）
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkajdxWUpZbGp2aDV5NVVSeWlpdlEzWUFQOGlFeHZENVUxRHd0SDZnVTBHZDlVVUNJRmZDWkdCQTJQdDFPZmdOTmRkbk5wSS1weFdmZnd6cHY3M0k3YWM0bnBNQ2RBS0Jr?oc=5
+・OpenAI、「GPT-6.3 Astra」リリース 動画・音声を直接理解、同料金で6.2の約3倍使える（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/12/2000003979/
+・クレスコ・ジェイキューブ、生成AIを開発プロセスに組み込みSI事業を高度化し、 社内実践で培った知見・技術を、顧客向けAIサービスとして体系化｜特集 IBM i＆AI ベンダー10社の戦略と取り組み①（アイマガジン）
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PdWVpRmJQaGVjMWhVejQzWTdCYXI1MGNFUUlzSlhDTU5ieUxtVzg0bEVENndaVHpFXzB1QW5SVDB2aWVMV2QxMjN6MU42TU5ta0pjT2w2SlYzZXFuQUJlR0hwT0s?oc=5
+・AI技術の「成熟を待つ」企業は失敗する 他社の「導入ノウハウ」を学習した企業の売上が1.9倍に（ITmedia ビジネスオンライン）（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTFBBUEtLS2hSRUJrUFJUb2VLOFl1WE5LN0pQQVFNbkVjY0k2d0hBaDVQcmpCOWRialVnWmNOWDJsT1MtdU1aQlo0UlhCUUk5WjV3MV9iTU16OEVwZGN6TUttd25LUWdKaFptemFuRWtxeTNGdDNNcklEYUFtdV8ySTQ?oc=5
+・月1円のiPhone17と月991円の18 Pro 2年の差はいくら？大手キャリア年末の店頭価格（iPhone Mania）
+  https://iphone-mania.jp/carrier-610068/
+・Qwen4で賢くなった判断AI「Clef 2」。Jev互換・無償のまま精度急伸（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2164299.html
+・「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/review/2163895.html
+・【レビュー】iPhone18 ProとiPhone Duoのストラップ〜純正と本革を比較（iPhone Mania）
+  https://iphone-mania.jp/goods-610016/
+・【今すぐ読みたい！人気記事】WindowsマシンにUbuntuを入れた！使い方さっぱり分かんない！なんて人のためのUbuntu入門（PC Watch）
+  https://pc.watch.impress.co.jp/docs/topic/readitnow/2164301.html
+・「Equalizer APO」をノブやわかりやすい言葉でコントロールできる「KnobEQ」v1.0.0 ほか【ダイジェストニュース】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/digest/2164160.html
+・Anthropic、AI研究自動化のリスク評価を引き上げ RSIによる能力急加速の論文も公開（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/13/2000003981/
+・変形するにつれて硬化し続けるチタン合金を3Dプリンターで作製することに成功（GIGAZINE）
+  https://gigazine.net/news/20261213-3d-print-titanium-alloy/
+・HUAWEI、修理作業費や往復宅配料をキャンペーンで無料に（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2164179.html
+・Premiereのカラーモードに込められたカラリストの矜持 プロダクト マネージャーに聞く、直感的グレーディングとは（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/11/2000003957/
+・前川恭子調教師がジーティーマイカで阪神JFを制しJRA女性調教師として初のGⅠ制覇を達成（GIGAZINE）
+  https://gigazine.net/news/20261213-kyoko-maekawa-wins-hanshin-jf/
+・ソフトバンク、イギリスなどで国際ローミングサービスを拡充（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2163641.html
+・ANA系の航空貨物が受付停止 不正アクセスの影響で（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261213de90915
+・12月14～12月18日に決算発表を予定している企業リスト（四季報オンライン）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6LWxfV2czdHpMY0xuVFVpczNZVGFtMWhrUncxOThaVktBbnRMMWVBbnFuQWlSR2tmTm5LWTlkdm1VUkxhUW5fSHMwblpSbUtzUlkwYUpNZw?oc=5
+・全日空 会員向けサービス不正アクセスで停止 情報流出は調査中（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261213de90770
+・ｎｏｔｅ(株)【5243】：株価・株式情報（夜間PTS含む）（Yahoo!ファイナンス）
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CWWlMX3p2ZzIwQm02U0ZCbHA3eW55b2VrQWlramhiTUdvT213VjVtVUJKaHNWbzVId184bFc0U2xoUWNrRFU5SnpQZ2NWei1vSEE?oc=5
+・EV購入補助 来月登録車から再び対象で最終調整 最大78万円軸に（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261212de90717
+・イトクロ、学習塾広告単価の高騰で減収も 広告宣伝費抑制で営業利益82％増（Media Innovation）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE02NFBzMC1tZmE4bkpqTzVlWm1tU054WU9DNjl3bTJ0dC1TTzVKbDlvUFo4cXd5MjdXOUZfbndYZDd3SDJCamxUN29xeHEyOWhqX1p6SWVSaTlCSTNPTEx2NFdvOU5nUmljZ2c?oc=5
+・千葉県の雨雲レーダー(実況) / リアルタイムの雨雲（tenki.jp）
+  https://news.google.com/rss/articles/CBMiQkFVX3lxTE9UYzl4RVZjSUlJaTd3S3R3QnppUDdkeG5DeFQ3Wmtuc3lGWEhnZHBlNEpIYXNNNnU2ZmdZZjdPUlVPQQ?oc=5
+・千葉県 八千代市議会議員選挙（2026年12月）候補者一覧・開票速報【朝日選挙】（朝日新聞）
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yTmhpYkc5eXBodGc3Q2RVY3pvem1YbXA0Rmd0RkpuRGxKZ1diS2VlLUpIajBRZWtqWmd2Ty0wNkQ4a2xRNURNREpWWnFNeVlKclAwYS1PeTNDLTg?oc=5
+・【独自】豪大手の超大型データセンター、東京西部と大阪東部が計画地に (オルタナ)（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjVGRjlMWkVFVXQ1T09PLTNib3d2akhRZEhmOTNXNEZJeVVpb0VtaURISU5YUTJQTUtycU9yMC1JM3FYdXNoTEZ5OTR1SEhmY0RyQl9xdTRxVG85TDZ3bzFtQlhaZF90Q1F1YlpPLXRxaUNyOEtCYkE2MTdFd21NY3Btc3JybndvX2pDWGln?oc=5
+・群馬・妙義山で千葉県の女性（62）が滑落し死亡（群馬テレビ）（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE1DYUZUUTFkSkMtQkNUTjk3d0NOcDN1RnlsZWlhcWEyTklBR045R0lxZmZJNnMyVkV3bU5iYkppcGZLQk1KNW9DZWdnVXhhRk84SEJFeE12WWFZNzlXZzBHQUxlNmVWV29HYzhTVHg0M21hY253bDhrZFB4bllqY0k?oc=5
