@@ -1,0 +1,68 @@
+・後発地震注意情報発表 気象庁と防災庁“日頃の備え確認を”（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261219de94102
+・【動画】Pickup NEWS（12月19日）（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261218de93974
+・対象182自治体は 北海道・東北・関東7道県 後発地震注意情報（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261218de94083
+・陸自隊員死亡 スタンガン押しつける動画 警察が押収（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261219de94142
+・あす～あさってにかけて関東甲信山沿い大雪 東京23区も積雪か（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261219de94146
+・政府 陸自「私的訓練」事件受け課題検証し対応策検討（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261219de94105
+・Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/19/2000004199/
+・OpenAI、マーケ業務向け「ChatGPT for Marketing」 Canvaなど連携し計画から測定まで（ビジネス+IT）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFTnE3dnBkQjdKWnZfRVVuM0MzYlczZmhMVEhtM0lLVThuNWd1aUhkeXZTSll0S0Y0SU8wdnl0NFBkTkNaOXNQQ1ozaWU1eVJHd2dB?oc=5
+・AWSがクラウド投資を拡大、サウジアラビアはAIの本格導入へ移行と幹部が認める（アラブニュース）
+  https://news.google.com/rss/articles/CBMi5gNBVV95cUxNcHVHRHFHNzRxME5pbEtWY2h5YVk4Skc1RVdCOWF3M1BoT0JCbWFuc2JUSVJrRHBuaDB5VFM2VmZGMEpMc2p6VE54UkM4X3k1clJYT0hyZ2EtNjI2MzBsU3pKa0RXYTdPRVNsUFhXUEJjcC1CNzBWQ2JyQXo4ckt0dEdOOTR2OHlGS0puQk5iWFl3Z0NTczBkVGhGODZuenp1X3k3SUhaeWJfQ1JfODE4YWVhRk1MY1k0NVkwN09GTEJPQW1nOG13RmZwa2dwSjBoTTlTRWNuVlc0UlNRRzhZNWJnQmQ5OUxXbWE1cFUzS2xkczQzXy1TWW5uQmhOYUNtT3ljWElTUnkyeE1sY21CQW9pUW9QTm8yYXNRczhmR2s1RUREMEowWE1yNkZaWlF0M1RUU1F0MzBDblp5Mk5jdy1Dci1uVkE2WXowa3lYd3JJR28xcW44SjhlVDlhanE1TkxLVmpzLWx3UXBZLW5XQUJtMjNWRnVIaV9FTi1Fajh1RGxXenF1ZmFzNlNvNWJKYXQtOTNISV9uRjYxcDBKbW9NWkM0SlFNLVN3SEwzeFFEc01nU0ZQU3F1REZCWFJTQm1iWXFLN1JFeWF0X3hURzlpLTZ4VDltcEt6UV9rYlVDNDV5d3c?oc=5
+・「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/
+・Claudeがメールから2段階認証コードを探し、承認後に入力 正式提供（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE90XzNsU3BoQXVJZDRzb2RVbmFubjdNRERvTzFMcU12Wk1xWFV1d3gyYVN5bVRrSGJBRGY3YzA2dHhXLW5yaVBweUtZTkYzdFJBdnNtbEJUMUNWVDlLc3oydVlpREZYdmg2ek1ia21aTXNldFBNSExaZ2RqS21HQ1E?oc=5
+・国内生成AI／AIエージェント市場規模は2027年に2000億円を突破へ（ZDNET Japan）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE5velRiZF8tSTVETEFweUREbW1kd01fZExsVHlUYUtlXzN1V19FZVotdnpkWjAwOXBYVHBaT3llaGlsZGYxbWhkY0g3REtvaHlpX044?oc=5
+・AirPods Pro 4／UltraはカメラとH3搭載へ〜イメージ動画公開（iPhone Mania）
+  https://iphone-mania.jp/airpods-610494/
+・【本日みつけたお買い得品】120Hz表示の27型モニターが約6千円引きで1万円ちょっと。アイリスオーヤマ製（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/todays_sales/2166290.html
+・「ChatGPT」がスマホのカメラ越しに周りを見て助言 ～「GPT-Live-1.2」が登場／“聞く・話す”だけでなく“見る”まで同時にこなす全二重の音声モデル（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2166279.html
+・Google Pixel 11aの主な仕様が流出〜処理性能や本体カラーが判明か（iPhone Mania）
+  https://iphone-mania.jp/android-610489/
+・【本日みつけたお買い得品】アイリスオーヤマの27型4Kモニターが5千円引き。USB Type-Cで65W給電（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/todays_sales/2166287.html
+・【本日限定】『ヴィンランド・サガ』『生徒会にも穴はある！』など50％還元！Amazon「マンガ年末7DAYS祭」／『火の鳥』『スキップとローファー』『ダンジョン飯』『ワンダンス』など1,000冊以上が実質半額【Book Watch/セール情報】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/bookwatch/sale/2166284.html
+・5年ぶり復活の「OM SYSTEM PEN」を雨の街で使ってみた ファインダー付きで何が変わった？（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/19/2000004163/
+・メディアが自殺の報道方法を変えるだけで自殺念慮を軽減できるという研究結果（GIGAZINE）
+  https://gigazine.net/news/20261219-media-reducing-suicidal/
+・AULUMU、映画「デューン 砂の惑星 PART3」とコラボしたiPhoneケースなど発売（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2166187.html
+・Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/19/2000004199/
+・2027年冬開始の新作アニメ一覧（GIGAZINE）
+  https://gigazine.net/news/20261219-anime-2027winter/
+・日本発の招待制SNS「Que」が登場、毎日のお題に写真や文字で回答（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2165047.html
+・日銀 ことし3回目の利上げ 今後の利上げは難しい判断（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261218de94093
+・小売企業の3〜11月期決算本格化、消費マインド冷え込みで冬入りか（日本経済新聞）
+  https://news.google.com/rss/articles/CBMifkFVX3lxTE5HeXFrLWd2YTB3eFhsTk9FTkdDU0I3UUZiYVlWU2xjTVdnNU5ORVN4alZwRW8zbFJpbFM2ems5MHVhRDlMZnlOVzNUR2lscVlMelctajJHVjdfbm1VWFpiblFVa0JialYxYVNXOFY5RVBFVk5TU3Y2aTR0TllmZw?oc=5
+・菓子メーカー「カバヤ食品」に不正アクセス 製品出荷など停止（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261218de94095
+・来週の中国主要企業決算 なし（みんかぶ FX/為替）
+  https://news.google.com/rss/articles/CBMiSEFVX3lxTE5WTjhSdUpXX1BvenB5VlgwaHYzdzk1NDFBcTBqV3ZyRDRDWUp0UFlXZ1d4QVhwMHZrMzc4UXM0QXdrT0VSM2h6NA?oc=5
+・高市首相“電気ガスの支援延長 ガソリン価格春先まで175円に”（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261218de94020
+・米国株式市場は大幅続伸、主要企業の好決算を好感(18日）(フィスコ)（Yahoo!ファイナンス）
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxNcFpDYk45NmdhMndJdmduTEhITTVVVFFqeWtVTExpZkh4QXBSLWtCQ1FVa2NvbXVTNmUtQTdRd3BjN2RhYWZlaHJ4SEh4WVRETlJEekpER2hqNnNrQWo4cjJ6anhLT1hRQlRtbVQtUGdrR09WLXNCY1o5VFRvNklqNE5jb08waHc?oc=5
+・デューン 砂の惑星PART3 USシネマ千葉ニュータウン(千葉ニュータウン)の上映時間・上映スケジュール（MOVIE WALKER PRESS）
+  https://news.google.com/rss/articles/CBMiYkFVX3lxTE93YlJFYUlUZWUxT3hWektyVFVxa2FaSF81M1pEb3BlZWUtZUU0cHUteHBHa08tbGVLcF9DQ3paTVN2bF90VzFRVlNRS3N6ZWYyZ0ZWZnl4c3dzOHJmbGMzUTNR?oc=5
+・【速報】千葉県、あす20日夜から大雪の可能性 県北西部を中心に積雪の恐れ（京都新聞デジタル）
+  https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qR3kwWXpGbE90dWQ0eGVtN25nZWRhbDMwRGhLVXBCR2h3RjNkdFdDQmxYNTk2RXZrXzg5eWpZZjFMeEI1QUxZZERSNldCY3NxVkJUQ2hZWTg?oc=5
+・【千葉県 印西市】市と市民が守り続けた水辺が世界の保全地区へ！「別所谷津公園と別所緑地」が環境省の自然共生サイトに認定（ニコニコニュース）
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ESDRZMi1OVDd2Z0dROFdJTElxOVJxUkx3OVR3SzlMcXJ5SE1DRVNkY19ydG55MEZlbFZGek9RcElseUJwM3ItTDVkNlBLb2NIM2ZHaWxucUplbzh6NWFqVzFIVFkyUDVK?oc=5
+・【千葉県】12/19の天気予報（FNNプライムオンライン（フジテレビ系））（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE9ROHJQWE9qNFJPRzAzbnBUZFF2MXoxVkU0RUQ1NmtEb3VMLTJjNWFXa1pWMlNIVTlQSjRrZzBxV0prSXNHaUo0SVYyc1lZN05fTWJEbDhSLWJDNElmSEFVUWxXYUJaSEVJam1iRUtqSXJrWk5zZC1QcmVIblE3NzQ?oc=5
