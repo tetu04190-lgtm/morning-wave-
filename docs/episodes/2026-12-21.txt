@@ -1,0 +1,68 @@
+・【最新】関東甲信 雪のピーク過ぎる 路面凍結 交通影響に注意（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261220de94758
+・横浜 港南区で住宅火災 1人が遺体で見つかる（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261221de94813
+・雪 鉄道や空の便など交通機関の状況は 予防的通行止めも（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261221de94789
+・車がガードレールに衝突 同乗の男性が重体 千葉 館山（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261221de94814
+・昭和南海地震から80年 次の巨大地震のエネルギー蓄積の可能性（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261220de94743
+・山陽新幹線 運転再開（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261221de94819
+・OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/21/2000004217/
+・生成AIが偽サイトに誘導 なぜ誤信（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VT3RmUjFvNmN5c1VNYXRmZUMwb1dsanpBRlJjNFpJRVZsNUxhT3N3MjUzdWZmWEVueEVWei0zNTNGZWhTRENMRWdwMTNvQWdt?oc=5
+・「AIツールを足しただけ」からどう脱却する？ PoC止まりを越えた企業の共通点（ITmedia）
+  https://news.google.com/rss/articles/CBMidEFVX3lxTE9jZ0M3WFNGNUhYd1huRUlERFFHN3VjSGxVMTAxMm51dHhYXzh3UEpyTTlyWGlpR2NGUkJPMng4RGlTMDJZNHRjN1BGX1BoRlY1VzJMWF9jZkRHdmFJSkdaWlctdzVwX0E5QUptdEg3NlJjX3lY?oc=5
+・Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開 動画入力にも対応（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/
+・AXIES2026において生成AIを活用したデータサイエンス教育環境の構築事例を発表しました（和歌山大学）
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE44SG00TmZEUVRFLWMyOThUMDMwY3JjZkRmSklDWXVwVTVqNjRmYTBRcFhRSzA4aXp2T2RSeFg3WDBOYTZYY29aaGhobEZGRXpMSDNDeDU4UGk1d05fdl92dllVWDA?oc=5
+・AI導入、現場の不安にどう答える？ 中小企業の経営者が社内に伝えておきたい3つのこと｜川上貴之（JIJICO）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE45ZF80T3JCRUY2ZXg2NVd3eDQ3djV0X1lvem1CeG1vcFV5T2U0UGJNSkZFMkFrTVJIam1MbXZEYXFDVFZMZE9haTVKNG0xRktXYjRiTi12cDhUUUhGcW43Y3NkdXZWcGxXYUE?oc=5
+・ChatGPTがApple Watchに対応、「dot」と音声会話（iPhone Mania）
+  https://iphone-mania.jp/iwatch-610396/
+・【本日みつけたお買い得品】リンツのチョコがAmazonで最大1,574円引き！ロッテ「ラミー」もお買い得（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/todays_sales/2166388.html
+・Meta、ローカルAIモデル「Muse Glimmer 1.5」を公開 ～GPU1枚のPCでも驚きの性能／パラメーターは300億、コンテキスト長は100万トークンに（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2166366.html
+・Google Finance、iOSアプリが全世界で登場〜AIが金融の質問に回答（iPhone Mania）
+  https://iphone-mania.jp/apple-610603/
+・メモリ8GBでもタブは閉じなくていい。Edgeを1時間放置したら性能ほぼ元通り ～パソコン工房「STYLE-15FH127-C7-UCEX」で検証[Sponsored]（PC Watch）
+  https://pc.watch.impress.co.jp/docs/topic/pckoubou_review/2166051.html
+・2.5/3.5インチのHDD/SSDをPCなどの外付けドライブにできるスタンドケースがAmazonでセール中【本日みつけたお買い得情報】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166367.html
+・サーバ証明書の一斉失効、一部を22日に延期 「人命や重要インフラなどに重大な影響」の可能性 JPRS（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/18/2000004197/
+・Anthropicが「AIを使ったAI開発」を制限へ、次期Claude Opusで事前学習に関する研究をブロック（GIGAZINE）
+  https://gigazine.net/news/20261221-anthropic-expand-safeguards/
+・[DATAで見るケータイ業界] 国内キャリア投資は2025年度に約2.5兆円へ拡大（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/column/mca/2166001.html
+・OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も 独自の目標を追求し、稼働停止に（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/21/2000004217/
+・ウェブページに日本語音声読み上げ機能を追加できる小型音声合成モデル「chibi-tts」が登場、3.1MBの極小モデルで高品質な日本語読み上げが可能（GIGAZINE）
+  https://gigazine.net/news/20261221-chibi-tts/
+・[スタパ齋藤の「スタパトロニクスMobile」]写真のホコリ取りはAIに丸投げ!!!（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/column/stapa/2165735.html
+・「新しい戦い方」対応へ 防衛大手がスタートアップと協業も（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261220de94721
+・AIデータセンターの｢排熱｣問題対策で注目の"業績好調"銘柄（四季報オンライン）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4eWZ5c2VsSXd4RzU0RTRqZUswOFRlSFN4WlpPdGJ1SHYxVVlEWWROX05RQ3B5eXFocU5hM0RqLUN6cXQwb1h6N296cTFNLVhzUmRKTE5UYw?oc=5
+・南米とのEPA交渉 実質的な協議に入れない状況続く（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261220de94754
+・マンスリーマーケット（1月） 投資家は落ち着きを取り戻すか（ニッキンONLINE）
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0S19CaVB3V0dwLWI1dXQ5ckVIblJuRXFiWTAyYjRVclhxR2ZYNVY1ampKcVJUcXU5WjlxVWRlMnJxR09EUFRsbnljR0s3Q3A4bHF0NjZB?oc=5
+・関西経済界の代表団が2年ぶり訪中 日中関係改善の糸口探れるか（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261220de94532
+・(株)ワイズホールディングス【5955】：株価・株式情報（夜間PTS含む）（Yahoo!ファイナンス）
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNdHlpcE8zTTFvc3c5QTdORDVkSjgzd2VZNnR1bkZZdXRjbkszeGtqRFBTTk9scGl3aE56QVhYSUI5V2V0UHJzUXQteExqazJrWHc?oc=5
+・新着情報“ロードスターSスペシャルパッケージ”2016年式ソウルレッドプレミアムメタリック入荷しました！（中古車のガリバー）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE0tQ2hOTk51LS11dW9SUmpNVVBKWEJwYVhHMkFmMnZpemZMV1hwUnRsZHZfUVp0TklWWTJJQUw1LVBHcUFUSW5oVmU3LUxzNEVoVkVTMFBVVERPQm0taFN4WkJfQ2ZKelVxbXktWE4xZVJPLUdRdFhQNEo5VnV3d0E?oc=5
+・千葉県の過去の雨雲レーダー(2026年12月20日)（tenki.jp）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE5tNEVTLV9VdnREaWR3N3BWdmZzTVR2cUNqdzdSRzl5cGdPcjZ5Yk94c2lERjBqTlNjOFN4d0pocFBzdXRlVEowelI2SmRRcXYwVFJFeWtwUQ?oc=5
+・孝太郎の爽快ゴルフバトル！【狩野舞子と真剣バトル！第3戦】 - www.tv-tokyo.co.jp（"印西市 OR 千葉ニュータウン when:1d" - Google ニュース）
+  https://news.google.com/rss/articles/CBMikgFBVV95cUxPM19YMkN6TkRzM0pVMU0tbmdtWnRiLVFtZzNSTGdTc2hPcl9VUWNGU1lVQWJQbkJtMHpQbTFWQ3FsOTJISXV0Y2RfbVc3REpPbmFWUm11VGVMLW94emtreWFlUzBUaEYyWG9BbnBlWUZZWDZCbzAyMTRaTjNQRDVKT2ZiRjFQa2xRb0pwUWVUTkV4dw?oc=5
+・【千葉県】12/21の天気予報 (FNNプライムオンライン（フジテレビ系）)（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMijgFBVV95cUxQSDQwVjZlbTBJbUg5RjgwNmRkd0dqc2FWVVdINk1ibzZseUFFaVo4RnI1MkI2NW5xZzBOZ1lwM2ROa21RTDhZbWcta0liOElpV3F4cnpFMXpSdVdFNWFnVUIyTzAtbG1JZDdWdEIxblNybFZBLS1sOHJDQW9VN0JzanloRmNBRzdIcHVXS09n?oc=5
