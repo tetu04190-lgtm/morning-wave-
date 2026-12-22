@@ -1,0 +1,68 @@
+・「マイナポータル」一部サービスを停止 不正アクセス検知で（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261222de95509
+・雇用保険の保険料率 1.35％で据え置く方針 厚生労働省（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261222de95515
+・小泉防衛相“無数のアザは格闘イベントによるものと受け止め”（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261222de95471
+・「彦根城」世界遺産に推薦へ 2028年の登録目指す 政府（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261222de95521
+・千葉や神奈川などでスリップ事故相次ぐ 路面凍結が原因か（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261222de95448
+・各地で今シーズン一番の冷え込み 凍結による事故に注意（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261222de95500
+・AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新 チームの規模も半分に（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/22/2000004000/
+・Claude新モデルに利用制限 批判（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxZ0JxOVFQbTlmUUQtZVVNNHhaZm4xc1RSOVNXdWticnBIY1RvTEQ2RXNfazUyNVljYkhzdFkwbVdIRkp5VWhId0xNMThMNmZZ?oc=5
+・freeeグループのAI開発ラボ、中小企業向けに 業務システムの個別開発と法人向けAI研修・コンサルティングを提供（Digital PR Platform）
+  https://news.google.com/rss/articles/CBMiQ0FVX3lxTE04cGllRlktMENibExaMVJ0aVY0ODJmNnBCaG14TXBxYlEyaFJGOHZMSHMxX19SdEJta2ktQ0hFa0pYSkE?oc=5
+・「全エンジニアにDGX Spark配布」から1年……費用対効果は？ 数千万投資の不動産テック企業に聞いた（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/22/2000004032/
+・Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開 価格は据え置き、年末年始は利用枠が2倍に（ITmedia）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTFB2a3RaMzdIak9tdFIzTGZWTERHRUl6STBia0hVem9aS2hxUXV3SmtiVUFBT2JFMWxpa0p2Q09NbXl3V0w2UnlDUTlibm1iYUVwY09kaXJYR0lVd25IdGNpcnZOQ2ZJZ2V5VlE?oc=5
+・AI導入済み中小企業で「現状維持」目標は15%どまり — Salesforce調査が示す、使ってみると難しくなかった現実 - ai.freelance-job.com（"AI 企業 導入 when:1d" - Google ニュース）
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE95WHlGSU1ROG5uekZrb3F6Q0p5UFRON1pxLUxWZ2JVbGo0anA2bTJQRnFGNlhIYzJFYUN4N05yaURzQjdIVU1zcXE5LVhQT1VhTDBNWGR4QlptenJtQjk2UFcxMjJ5MFdiQW52dTZn?oc=5
+・【独自調査結果】iPhoneのバッテリー最大容量は？ 交換費用と1日のもち（iPhone Mania）
+  https://iphone-mania.jp/apple-610668/
+・SSD生産を東芝が手放す。キオクシアに譲渡しニアラインHDDを強化（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2166799.html
+・【私の推しツール】【私の推しツール】個人のニュース配信でn8nを使い続ける理由（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/30threctool/2164514.html
+・【第18回アンケート】初売りでApple製品を買う？ 狙いと予算は（iPhone Mania）
+  https://iphone-mania.jp/apple-609437/
+・【本日みつけたお買い得品】松屋の全部盛り30食セットが約7千円引きの半額以下でオトク！AmazonクリスマスSale（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/todays_sales/2166796.html
+・Anker完全ワイヤレスイヤホンの定番が過去最安値！「Soundcore P42i」が7,490円！Aamazonでセール中【本日みつけたお買い得情報】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/goodbuy/2166801.html
+・Epic Games、ゲーム素材のAI学習禁止を巡り物議 「AIに全面注力」のCEOが理由を説明（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/22/2000004279/
+・Googleが「AI検索により元記事のクリック数が大幅に減少」したことを認める記事を削除、理由は編集上のミス（GIGAZINE）
+  https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/
+・JCBとGoogle Cloud、AIエージェント決済で協業検討 Google ウォレットの利用拡大も（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2166805.html
+・ソニー、タムロンの完全子会社化提案を撤回 タムロンが「検討終了」発表（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/22/2000004277/
+・ChatGPTやClaudeで作成した資料のバラバラなデザインをサクッと統一できる「StyleDocx」を使ってみた、117種類のデザインパーツと豊富なテーマでHTMLやCSSの知識なしに編集可能（GIGAZINE）
+  https://gigazine.net/news/20261222-styledocx/
+・Meta、AIエージェント同士がつながる新機能「Museネットワーク」 予定を自動調整（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2166821.html
+・日経平均株価 小幅に値上がり アメリカ市場で上昇の流れ受け（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261222de95567
+・株式会社LogProstyle、2027年3月期上半期の決算を発表（PR TIMES）
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE5GcTQxOWhEX1g5OTdoanJSbmRtcWxHTWJsVC15bDRFbGJfNEhwNVRlbEM3LWUyWDh6VHAwRGd0VEp5NXEzaWwxc01kbnluZl9Mb0VuQWFGQ2lBSkt6ZFp1SGFxRHgtQVVYbnNv?oc=5
+・アメリカ議会 中国などへの半導体輸出 規制強化の法案可決（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261222de95507
+・在庫も店舗もないのに総資産7000億円超！メルカリの決算書に隠された「儲けのカラクリ」 | ビジネスに効く！「会計思考力」（ダイヤモンド・オンライン）
+  https://news.google.com/rss/articles/CBMiTEFVX3lxTE5WOUtkakc4Vlk2ZTNFT252NllPaVE1MlhaU0dja0JyTEQybGtIU1pEdUxUMW9vZFI3RWxUVUdvazYtN3FHNV94WjdVSzQ?oc=5
+・来年度予算案編成 片山財務相と各閣僚が折衝へ（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261222de95556
+・東建コーポレーションにランサムウェア攻撃、決算発表を延期（ScanNetSecurity）
+  https://news.google.com/rss/articles/CBMibEFVX3lxTFBkS2RYQW9VZ2JXMUhCaS1jYkw2WmVqNTlqdFZ1elVhcXdlYzlOcGR4eUZ0d3JtY05YcWVsdldoaTNZNU9fV3Q3WWRmMnE5Mno1dXd3MHpYMUpBdV9LYVNMX3dXc19pWlAtaENrVA?oc=5
+・ジュマンジ／オープンワールド イオンシネマ千葉ニュータウン(千葉ニュータウン)の上映時間・上映スケジュール（MOVIE WALKER PRESS）
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HNWRHLWpMUEYwVS1na1E5WGRnbng1ZWRQd3h3RlhhRWhfTWZPVlZzaERJZHpNbDNWckpyUnhxR1dnY3U2akRlbkVScnY4ZVI5YmlvUUV0SG9MZlc4V1gxZA?oc=5
+・千葉県 東庄町長選挙（2026年12月）候補者一覧・開票速報【朝日選挙】（朝日新聞）
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE93LXR1QzZHUVJxVHdROU15MUNCb2Z4UDgtQlhVaHBlSnZzYUxHdGFmaldTbDkxckNyeDhyd2s4SkctX1lrbFo1SGs5TExWRDRpbmo5RjB6NVJ5QTg?oc=5
+・千葉県・京成電鉄・北総鉄道，「チーバくん誕生20周年記念乗車券」とコラボグッズを発売 〜京成千葉駅と千葉ニュータウン中央駅にフォトスポットも登場〜（鉄道ファン・railf.jp）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuOVRfbng1aFdybDhUcDlRUTRvX2tDXzFsZ25ObEdRaHJrenJqV3VWajVIdWZjU056TmRxNUhnTVEyQmMtV0dMMWR5OXlZTHE4VDI0bHVHWQ?oc=5
+・千葉県の過去の天気(実況天気・2026年12月21日)（tenki.jp）
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6aE5Lc1R0ZUFHMmVMalV2S3JSNGtKQUdwbzRqU1MxRV9vbnlNRTVNQUxpcHhwQWpQaTN5ZjNyLWVKX090MUctcWRobVNoMFo5RDZpbGRUT1pUUQ?oc=5
