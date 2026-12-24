@@ -1,0 +1,68 @@
+・京成電鉄脱線事故 脱線車両を切断して運び出す方針 影響続く（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261224de96565
+・名古屋 1億2000万円強奪 タクシー降りた直後に襲われたか（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261224de96725
+・運転免許証の不適正流用は33道府県警に拡大 調査結果を公表（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261224de96629
+・中国大使館侵入事件 元自衛官に猶予付き有罪判決（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261224de96686
+・全国の競輪が中止 不正アクセスで個人情報漏えいか（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261224de96621
+・3年前の本田航空機エンジントラブル 燃料送り込む装置不具合か（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261224de96582
+・Museで確定申告準備も 「写真のレシートを全部登録して」でfreee会計に登録・仕訳（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/
+・Claude Code開発者「今の私の使い方」12選を紹介 「1年前から大きく変わった」（1/2 ページ）（ITmedia）
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE1DRjJkaVpEY0ZJSWZkZnl5ckJYbWxnNG5xaFIwaDlkbExBdXVzUC1iSlFpcmJ0Wkdjb3ZoaGdRWlRRZGNRa1JwV1JvbjFYem5yWDF0TU5RZ0lHWndQODYzMndBUjFzcDI4SUFYcQ?oc=5
+・中国AI企業へデータ販売、米スタートアップに厳しい視線⋯連邦議会で規制導入の動き（Business Insider Japan）
+  https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTNLMkp3d2RtNTR4bWVvMm5XU3BDaUxNN29jMkFVTW5nbUdfMUt0UnUzV3l3M29YMzY5UXlsSXFTbzQxcmZUVmIwYTJfQk9ldEUwZUh2bGJYOXF3ODFzZlVjTEdwVExEVFJMSFJkLWVfZmlSTVpOakV0RFFEb3hHVWdqUDdQQmZOdDU0ZVBvRGJBVzZyaTdoZkc5bw?oc=5
+・サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/24/2000004364/
+・法人向け生成AI「HEROZ ASK」、Microsoft 365連携とマルチエージェント・ワークフローを強化（HEROZ株式会社）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hQjdWcEJjYzhIa0tiUXZKN0pkNlFxSklJWEgwNXkzbm1FSFZaZU1VWU9SSFBrYUpnYkxNYXFQOUxoRzNKaDhSTjV3LXlHV1Bwa0lR?oc=5
+・大企業の95％が高度なAIを導入、セキュリティ体制の整備は日本で8％──アクセンチュア調査（EnterpriseZine）
+  https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiTzNrMTNDUTVvRHBUd25OOFIwcTREMU5Nc1NzbzhfbHJDdTlWbjAzR1YyeGVHeTd6TkdELUZORlQ2Rm9uaVdsWmRnRXBfa3BaNzQxTnRB?oc=5
+・iOS27.4はいつ配信？1月26日が有力〜過去4年の日程から予想（iPhone Mania）
+  https://iphone-mania.jp/ios-610816/
+・DDR5値引きでも売れず、スポット価格が12月に16%下落。NANDは底打ちか（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2167542.html
+・Ryzen 5 5500GT搭載でメモリ16GBのミニタワーPCが1位。N150搭載の10.1型2in1タブレットも4位にラインクイン【マウスコンピューター売れ筋PCランキング［デスクトップ/ノート総合編 2026/12/24版］】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/moupcran/2166892.html
+・ワイモバイルでiPhone16が95,904円に値下げ〜新規・MNP対象、在庫限り（iPhone Mania）
+  https://iphone-mania.jp/carrier-610766/
+・マウス、240Hz表示対応の27型フルHD湾曲ゲーミングモニター（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2167537.html
+・ソニーのゲーミングイヤホン＆ヘッドセット「INZONE」が安い！Amazonでセール中【本日みつけたお買い得情報】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/serial/goodbuy/2167557.html
+・ドスパラに不正アクセス、26年間分・727万人超の顧客情報漏えいか 銀行口座情報も（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/24/2000004366/
+・Cloudflareのサイバー攻撃対策チームへの問い合わせ件数が3000％増加（GIGAZINE）
+  https://gigazine.net/news/20261224-cloudflare-reports-3000-jump-cyberattack-response-calls/
+・クリスマス限定「povoガチャ」、350円で「データ使い放題（25時間）」が最大5回分当たる（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2167602.html
+・サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/24/2000004364/
+・GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」（GIGAZINE）
+  https://gigazine.net/news/20261224-present-winter-2026/
+・ソフトバンク、「Starlink Mobile V2」活用へ――スマホ直接通信で高速データ通信・音声通話（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2167580.html
+・株価 値上がり 米中貿易摩擦「休戦」を好感（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261224de96718
+・ベトナム企業の99％が27年の業績改善を予想、UOB調査［経済］（VIETJOベトナムニュース）
+  https://news.google.com/rss/articles/CBMiZEFVX3lxTE40ZHVNdTJKVGZiZVFLNFJGYTdGWjk1eXlLZEdnTm5mV1ZEa2NkdTZmeHVGQUlvdnhOMWRDT0x4UVVfRllzRUdDS3VnSTdHeFBlWThTMENKc3JFbzlscWpsU00td2w?oc=5
+・全国の競輪が中止 不正アクセスで個人情報漏えいか（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261224de96621
+・【Qの世界】〔銀行役員の業績連動型報酬〕取締役への株式割当制度導入拡大の背景 銀行業の持続可能性向上への寄与に期待（ニッキンONLINE）
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4b2tkVm1tcTduTzFsb092Ym9NM0JnN0NjWV9uaVFlZkltRENRd05Zc2xZTF9VTFVaM19QZEZhalN6SzEtYnRCNDJ4aFp5My1fTUdqNk8yUzIzLS0wcUU5cw?oc=5
+・NYダウ平均株価5万ドル台に 中東への懸念後退や米中休戦延長で（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261224de96601
+・関経連、企業の情報開示巡り提言 四半期決算短信の義務付け廃止など（日本経済新聞）
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE91OGJqMjBpeGd2aDJNZ3lrWGRZeEZaUEFKelpZdk5PcmdCYkxub0dlNnRKSWJFQ0tYTktGSHo5VmMyLVcwNG83RkV2RXVxX0d2RGdZRnNSV3VXaC04MzZRT29YR1NzRFJJdmRRRw?oc=5
+・ジュマンジ／オープンワールド USシネマ千葉ニュータウン(千葉ニュータウン)の上映時間・上映スケジュール（MOVIE WALKER PRESS）
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE96TlJ2OXR3QTVIc2pwSm42azdOc3FINGlvQVFGZ2pjbTNkclhiOFU3SENhd0FUaTJTT1RtVTZVU2lXVHJHYlV1cVE3Y2J5dlBOME9uUEItRS15WEVfTzcyZA?oc=5
+・市町村DX通信（千葉県公式ホームページ）
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxNWDZMd2Q3bEluR0x4RmtQaVYwdVdSLXM3ZDlLZzdybllaeDBDcGRfTXBRY3RVYWNvY3ZtWV9idTc5bG1mR19lZjR2ZlpUSmMzYWlYNGFzcS1HVFZUR3A0aVY4ZTRRSDdzZmVONVQ0dk5WRUk3Z21DQWFnUV9kQjY3MVpVZw?oc=5
+・全国の自治体が注目する印西市 データセンター集積地としての評価とこれからの課題（選挙ドットコム）
+  https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MSWxQbEo2QzgwcXUwTE42RkwxRklDamM2blY0anVub1JydkY3YUgyZnNILVBxSXM1cVl5bjVXeFRoLUM1d0kzaHVGdDA5TFFqTzRPRnRfT3RlTXJNMU44?oc=5
+・千葉県の過去の天気(実況天気・2026年12月23日)（tenki.jp）
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE44OEo2d19MOURncUMzaVBkUGxlU1pMRy1aOHllSjRKdGVVR2xsWUtHYjNYS1RUbFQ5TWJJUk5pQjlvWkh5WDNPeVpWbmY3Z1pTS04yVGU0dXVLUQ?oc=5
