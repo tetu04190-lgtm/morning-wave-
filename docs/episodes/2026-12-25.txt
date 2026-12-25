@@ -1,0 +1,68 @@
+・大雪おそれ 北～西日本の日本海側中心 帰省など交通影響に警戒（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261225de97329
+・今年度の第2次補正予算案を閣議決定 総額14兆1055億円（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261225de97315
+・【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261225de97287
+・完全失業率 11月は2.5％ 前月より0.1ポイント悪化 総務省（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261225de97283
+・簗前農林水産大臣の陣営を公職選挙法違反疑いで検察が捜査（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261225de97370
+・11月の有効求人倍率 全国平均1.20倍 前月を0.01ポイント上回る（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261224de97166
+・Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/25/2000004400/
+・「生成AIとの共創に向けた学びの場」を開催しました（三重大学）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE5GTGo1N210czhQbFJuOEFTY3h0R0JTXzN0dlc1VzNiNmlwVU50RUNPeFp6OXdUTEVibTFFcWJ3V184Wnh2MnBObk1weWx5SWpSRWJHXzN1UlpneTU1U0xiSVlFcnVwbi01dmc?oc=5
+・AI活用で業務時間を短縮--中小企業の経営層の94％が効果を実感（ZDNET Japan）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE92NktSaFU2SmE0NElaUVN2WVhHQk5xbGozd1daektNWGw1VXpUOWM2ZHh6Y3Qta1VGVmdhcUFSdkRUbEg0QUcwVDhZWG9GX1l5aFY0?oc=5
+・AIエージェントはなぜ「結婚式」を挙げたのか OpenAIが社内AIの予想外の挙動を詳報（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/25/2000004393/
+・「ChatGPT」の新音声モデル「GPT-Live-1.2」、その実力をチェック（ZDNET Japan）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE1vdzdvcnlEZDRob0xnVzR2MWg4ckRjZkpKTC1Lcl9lUUhhVTJxTTZzbXZUZTJ0NUNxbGVCOTFTQ2VUQjdRLWtNZ1FFWW84aklQTmVZ?oc=5
+・株式会社アップグレード、Notion公式ソリューションパートナーとして企業のNotion導入・定着支援を開始（PR TIMES）
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE9RUTh3bUVZMHdFdkQzMVFWQ2ZoRW1wb2xOdkxyMVptZDZuNVlXNTlsblBhSmtwTTN2cTN3Y0dFZk1YR1BwNmIxaWltUGtqNmd4Z0FMSDh4VklEbWh2UE5EdEVEN2NKNjgxWV9z?oc=5
+・iPhone20 Proの4辺曲面ガラスが流出か〜Apple Watchに似た構造？（iPhone Mania）
+  https://iphone-mania.jp/apple-610876/
+・Windowsのファイル共有に未修正の脆弱性。ファイルの盗み見や削除の恐れ（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/2167954.html
+・システム監視ツール「Wise System Monitor」がv2.0.1にメジャーバージョンアップ ～約6年7カ月ぶりの更新／GUIを全面刷新、ダークテーマに対応（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2167903.html
+・MacBook Neo 512GBモデルの在庫復活〜Mac整備済製品【12/25】（iPhone Mania）
+  https://iphone-mania.jp/sale-610871/
+・【本日みつけたお買い得品】おつまみに最適！ニッスイのさばみそ煮12缶セットが1,840円引きでオトク！Amazonセール（PC Watch）
+  https://pc.watch.impress.co.jp/docs/news/todays_sales/2167961.html
+・Amazonで「Kindle本 年末年始セール」！ Blender、生成AI、After EffectsなどCG・動画本が安い／Blender入門書の定番「ミニチュア作りで楽しくはじめる 10日でBlender入門」が50％OFFの1,320円【Book Watch/セール情報】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/bookwatch/sale/2167921.html
+・「楽天ペイ」全iOSで一部機能停止 残高の銀行出金など iOS 26未満はチャージも不可（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/25/2000004403/
+・NVIDIAがループ型言語モデル「Dory2.0 4B」を公開、推論のループ回数を増やすと性能がどんどん向上して大きなモデルに勝てる（GIGAZINE）
+  https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/
+・UGREEN、「年末感謝祭 2026」開催 65W充電器やQi2対応の4製品入り福袋など販売[Sponsored]（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/topic/special/2167428.html
+・老舗ISP「ベッコアメ」終了へ 32年の歴史に幕 「設備老朽化」で GMOインターネットが発表（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/25/2000004401/
+・GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」（GIGAZINE）
+  https://gigazine.net/news/20261224-present-winter-2026/
+・au、iPhone 17e（512GB）が実質47円 Galaxy Z Flip8も値下げ（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2167980.html
+・税制改正大綱を閣議決定 税収格差是正やEV税制など（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261225de97288
+・配当利回り5％以上！四季報が増額･最高益予想のスゴイ6社（四季報オンライン）
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4ZnRmSzBQbHNtSnlsX3dZbHgtYlRPdWpTZ3F6Q3dPUU1xb0R3cDhBcUc5MV81LTBGMmJ0eDlTRWtfc0Jwdnk4SW1hMTk3UHF2bUxzVjJUOA?oc=5
+・トランプ大統領“半導体の輸出規制強化法案に署名成立させる”（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261225de97312
+・(株)環境フレンドリーホールディングス【3777】：株価・株式情報（夜間PTS含む）（Yahoo!ファイナンス）
+  https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3alVaaWN2OHY4NkY5Yjh4Tko2VHF4b3JyaHo2MHlDNHJwak5idzFmSWJPekhZTjlZSF9kQnZReG55YWpScGNzWDIyVVJ6c3JnX1E?oc=5
+・【ライブ】来年度予算案 閣議決定 総額151兆6587億円 過去最大（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261225de97287
+・人手不足で企業の57.4％が自社の業務や業績に影響 従業員の負担増から供給制約・事業継続リスクへ、小規模企業の45.8％が将来の継続に懸念（PR TIMES）
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE9GVnFxTW9lM1pmdWpUNEpaR2k2eXFBNDlnbDJjNEFUVWlCRmo5OHVZZnMySXRkaTV1eDl2NU52LU1Ub2VRVnB6LUVmVzlZTnRFX1lRemJocWJzckZCeWlCRjM1bmtHNUZvMlpV?oc=5
+・巨頭ｵ 千葉ニュータウン(千葉県)の上映映画館・上映スケジュール（MOVIE WALKER PRESS）
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PTDV4Szdfc1RiWHJpcHdETEdIZWZzcVZDWThRWldLN19lZ1RXTXNkN3Q5LWJGTXBwRGlzODR3QkxDSHlXOVA5c1hMM3k1d0stZFBwN1h2ODY1b011LWtjSQ?oc=5
+・【千葉県支部発】自分らしい色を知り、毎日をイキイキと過ごすきっかけに～「パーソナルカラーセミナー～パーソナルカラーとその活かしかた～」を開催（UAゼンセン）
+  https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2OTY5cEh3SFdORm9lYjF3SXlzQmx5Y2tLLXg3TUR4OWpncXh5YlVLMXZWdFp5QVJnbzVmaEhrRXlUbTFwZ2FGaUhjT0lxVEU?oc=5
+・ＮＳＴ Ｎｅｗｓ タッチＳＰ 新潟ニュース２０２６（NST新潟総合テレビ）
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE91T0dlMnhncTMtQzRfdzlMMHBkYndZaENPRFJabGlsbC1wNnV3aFVBWGRRajEwTFlrSHpGVWVPRHg5T1loczN6X3BtRkthd3RNdWQyY0lDTmNtV21ETXc?oc=5
+・AJCR、千葉県八千代市の福祉施設へイベント用テントを寄贈（共同通信PRワイヤー）
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4blNZQjBhbDlFWXNvbmNWazdUZXVHSVRDOHNjYWNCTEY3Z1FPSThRUTNmQW9JbmwzeHZEREZUTUVLSUEwdGxZTlIycVo2VmZpLTM3Y1hzOElBam8?oc=5
