@@ -1,0 +1,68 @@
+・富士山と米レーニア山 両国立公園が初の姉妹提携へ（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261226de98026
+・京成電鉄押上線 一部区間で運転再開 脱線場所の復旧続く（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261226de98011
+・あすにかけて日本海側中心に大雪のおそれ 交通への影響警戒を（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261226de97921
+・【動画】Pickup NEWS（12月26日）（NHKONEニュース|社会）
+  https://news.web.nhk/newsweb/na/nd-20261225de97603
+・帰省ラッシュ始まる 航空各社 国内線下りはきょうが混雑ピーク（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261225de97894
+・防衛省 陸自事件受け 可能なものから再発防止対策を講じる方針（NHKONEニュース）
+  https://news.web.nhk/newsweb/na/nd-20261225de97912
+・人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html
+・AIはテロ攻撃を計画できるのか--「ChatGPT」「Claude」「Gemini」「Grok」を米当局がテストした結果は（ZDNET Japan）
+  https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hNkY2c2NDVnJ3UjRBVEpzcmE0bld5VTFwSktIeV9yT3N6Y2JqUXdkTkNZOWRkd2JWbVFzZ0Fad1ZTMFdkdHJ3ZHRpZW9IZF9tUnZr?oc=5
+・NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/business/articles/2612/26/news007.html
+・今日の Claude Code 12月26日（土） — Data is CITY（テレポート株式会社）
+  https://news.google.com/rss/articles/CBMibEFVX3lxTE5qSFhhY01hZF9ycEhXTUxKN0xsQUZvNWNBV1RfOG05ZF9Hd1c4VG11TTByT01DRGVkV0pZN2txbFdJRG9hbmNVa0Q1U2hvQ3ZZYzJBTm1NSzFHTndxQUV4clNHZDVLWHphV0F4SQ?oc=5
+・中小企業AX実装ガイドラインの意見募集が開始、自社は何を確認する？ 対象19業種とAI導入の準備4つの手順（JIJICO）
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE1WS0NNNkY5TDZaRTJCT3BGU240Z0d2M2tRNHBOWEhpQXZOaUlCTlc0T1BISExOZDFtbl95QWhRSWc4UjllUmJWeC1VSHZGaHFZSElmMlN3NHQzS1dyQ3g3TGJxWEJIWksyNFE?oc=5
+・「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋（ITmedia AI＋ 最新記事一覧）
+  https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html
+・iPhone20のMagSafeが2重リングに？薄型化と磁気吸着力向上が狙い（iPhone Mania）
+  https://iphone-mania.jp/apple-610917/
+・【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間（PC Watch）
+  https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html
+・約608MBと軽量で自作GUI環境を搭載しUSB起動も可能なLinux OS「34OS」v2.2 ほか【ダイジェストニュース】（窓の杜）
+  https://forest.watch.impress.co.jp/docs/digest/2168311.html
+・iPhone Air 2が最終モデルに？2028年のiPhone20で統合説が再浮上（iPhone Mania）
+  https://iphone-mania.jp/iphone-air-610913/
+・【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない（PC Watch）
+  https://pc.watch.impress.co.jp/docs/topic/readitnow/2168357.html
+・無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応（窓の杜）
+  https://forest.watch.impress.co.jp/docs/news/2168153.html
+・AIに調べごとを頼み……失敗 漫画「1週間後に生成AIで恥をかく新入社員」【残り2日】（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/26/2000004313/
+・PCの性能をサクッと測定できる「ファイナルファンタジーXIV: 白銀のワンダラー ベンチマーク」の使い方まとめ（GIGAZINE）
+  https://gigazine.net/news/20261226-finalfantasyxiv-benchmark-evercold/
+・「楽メール」のセキュリティ強化、「Rakuten Link」からの利用は要アップデート（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2168137.html
+・“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証（ITmedia NEWS 最新記事一覧）
+  https://www.itmedia.co.jp/news/article/2612/25/2000004421/
+・韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表（GIGAZINE）
+  https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/
+・MVNO向け「5G SA」開放を促進、総務省がガイドライン改正（ケータイ Watch）
+  https://k-tai.watch.impress.co.jp/docs/news/2168224.html
+・来年度予算案決定 成長実現できるか実効性が焦点に（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261225de97903
+・来週の欧州主要企業決算 なし（みんかぶ FX/為替）
+  https://news.google.com/rss/articles/CBMiSEFVX3lxTE5Rb1pXWE44X0g1bVVqM2dTMkx0eFAyRlNlZ3gxeVhPWnktazNVeGNpSUtCMWJWRG1QNjlyWjQ5N25KTWhEWWpxMA?oc=5
+・来年度予算案 与党“年度内成立目指す”野党“内容精査を”（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261225de97911
+・IR決算発表スケジュール【12/21週】なし 【1/4週】日高屋、あみやき亭、吉野家など5社（FDN フードリンクニュース）
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wMFMyVDljSUVFNnpuMklOaXdJbVUxYjg2Vm1Fb1R4am9BbHAxME9YeTVlWGFlWUxjcUlMNkJuUVFkalVXS2wzVndBanRleGlOd1Y5cVVsUFExZ1hiVHJtRV9CSQ?oc=5
+・ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え（NHKONEニュース|経済）
+  https://news.web.nhk/newsweb/na/nd-20261226de97918
+・清水は過去最高益、鹿島・大成・大林も利益予想を上方修正…ゼネコン4社の業績が上振れたのはなぜ？（ダイヤモンド・オンライン）
+  https://news.google.com/rss/articles/CBMiTEFVX3lxTE4ySVlFdXFkZm5FdllXSGhNRTl2YVNxaElSdm9JcjNwQVVhVGYzN3BDTnhhd1hDZk1EUFVPdngzTDgtX0J4MEt3cHM5bzc?oc=5
+・ジュマンジ／オープンワールド USシネマ千葉ニュータウン(千葉ニュータウン)の上映時間・上映スケジュール（MOVIE WALKER PRESS）
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE96TlJ2OXR3QTVIc2pwSm42azdOc3FINGlvQVFGZ2pjbTNkclhiOFU3SENhd0FUaTJTT1RtVTZVU2lXVHJHYlV1cVE3Y2J5dlBOME9uUEItRS15WEVfTzcyZA?oc=5
+・令和8年度白井市総合防災訓練を実施しました（白井市）
+  https://news.google.com/rss/articles/CBMiiAFBVV95cUxNN3V0a2xZTWlNMWxJTmFUZVctLVc4Z1VHbVc0TTdxMFZEMndEelR0YzE3c0FXXzBkZnliOG1Wd0JZOFZKT0FqNzJCbW5SWG11R0pUWHkzVVpSYUFxWHZZQ01SLVloNEhuNmFyOUtyZXMtZXdUa0hMSUdyN1ZYQlJVcTJNbXBfMFJO?oc=5
+・孝太郎の爽快ゴルフバトル！【狩野舞子と真剣バトル！第3戦】（テレビ東京）
+  https://news.google.com/rss/articles/CBMikgFBVV95cUxPM19YMkN6TkRzM0pVMU0tbmdtWnRiLVFtZzNSTGdTc2hPcl9VUWNGU1lVQWJQbkJtMHpQbTFWQ3FsOTJISXV0Y2RfbVc3REpPbmFWUm11VGVMLW94emtreWFlUzBUaEYyWG9BbnBlWUZZWDZCbzAyMTRaTjNQRDVKT2ZiRjFQa2xRb0pwUWVUTkV4dw?oc=5
+・【千葉県】12/26の天気予報（FNNプライムオンライン（フジテレビ系））（Yahoo!ニュース）
+  https://news.google.com/rss/articles/CBMif0FVX3lxTE95NGxCOWl5V2ItcUhZSFhEV3hDR2FHVXhocE93Z05oSUZSd01hSHUtenBvTjh0dFVfSkJTVC1uaDNMSlZSd3BoSjdIYjRiZTBFbVZKOENneDJNS2ZLemZfaUhPM3l4c2Y4dEROVTJEcVBOWUd2eG9FU3I5TWNTZXc?oc=5
